@@ -1,7 +1,6 @@
 "use client";
 
 import { memo, useCallback, useMemo, useRef } from "react";
-import { StatusBadge } from "@/components/event/StatusBadge";
 import { Credit } from "@/components/media/Credit";
 import {
   AshSweep,
@@ -142,7 +141,11 @@ export const EventObject = memo(function EventObject({ event, y, priority = fals
       data-type={event.type}
       data-mode={visual.mode}
       data-special={special?.kind}
-      className={cn("obj group pointer-events-auto w-[min(300px,74vw)] transition-opacity duration-300", dim && "opacity-40", lit && "is-lit")}
+      className={cn(
+        "obj group pointer-events-auto w-[min(286px,73vw)] sm:w-[min(340px,72vw)] md:w-[min(380px,66vw)] lg:w-[min(276px,22vw)] xl:w-[300px] transition-opacity duration-300",
+        dim && "opacity-40",
+        lit && "is-lit"
+      )}
       style={{ ["--float-dur" as string]: `${5 + (seed % 21) / 10}s`, ["--site" as string]: color }}
       onPointerEnter={() => event.siteSlug && setHoverSite(event.siteSlug)}
       onPointerLeave={() => setHoverSite(null)}
@@ -186,14 +189,14 @@ export const EventObject = memo(function EventObject({ event, y, priority = fals
           </div>
         </div>
       )}
-      <div className={cn("caption-plate obj-caption mt-3 max-w-[320px] space-y-1", isClosing && "text-center")}>
+      <div className={cn("caption-plate obj-caption mt-3 max-w-[360px] space-y-1", isClosing && "mx-auto text-center")}>
         <p className="obj-line font-mono text-[11px] uppercase tracking-widest text-[var(--accent)]" style={{ ["--li" as string]: 0 }}>
           {loc.dateLabel}
         </p>
         {site && (
           <p className="obj-line flex items-center gap-1.5 text-[11px] uppercase tracking-wider opacity-75" style={{ ["--li" as string]: 1 }}>
-            <span className="h-1.5 w-1.5 rounded-full" style={{ background: color }} aria-hidden />
-            {localizeSite(site, lang).name}
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: color }} aria-hidden />
+            <span className="truncate">{localizeSite(site, lang).name}</span>
           </p>
         )}
         <h2 className="obj-line font-display text-lg font-semibold leading-snug md:text-xl" style={{ ["--li" as string]: 2 }}>
@@ -210,11 +213,6 @@ export const EventObject = memo(function EventObject({ event, y, priority = fals
           <p className="obj-line font-mono text-[10px] opacity-70" style={{ ["--li" as string]: 4 }}>
             {t.cave.photoNote}
           </p>
-        )}
-        {!isClosing && (
-          <div className="obj-line" style={{ ["--li" as string]: 4 }}>
-            <StatusBadge status={event.status} className="mt-1" />
-          </div>
         )}
       </div>
     </article>

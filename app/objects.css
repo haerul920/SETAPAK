@@ -65,7 +65,7 @@
 
 /* Visual */
 .obj-cutout {
-  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.35));
+  transform: translateZ(0);
 }
 .obj-ground {
   background: radial-gradient(closest-side, rgba(0, 0, 0, 0.35), transparent);

@@ -1670,7 +1670,7 @@ export function NusantaraMap({
       />
 
       {/* Kontrol HUD 3D di Pojok Kanan Atas */}
-      <div className="peta-noprint pointer-events-auto absolute right-3 top-3 z-20 flex flex-col items-end gap-2">
+      <div className={cn("peta-noprint pointer-events-auto absolute right-3 z-20 flex flex-col items-end gap-2", isQuizMap ? "top-3" : "top-16")}>
         {/* Tombol Navigasi Cepat Kamera 3D */}
         <div className="flex flex-col gap-1 rounded-xl border border-white/15 bg-[rgba(16,12,9,0.75)] p-1 shadow-2xl backdrop-blur-md">
           <button

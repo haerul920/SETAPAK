@@ -1,13 +1,11 @@
 "use client";
 
-import { Volume2 } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { sortedEvents, type EraId } from "@/data";
 import { eraAtYear } from "@/lib/layout";
 import { audios, type MediaEntry } from "@/lib/media";
 import { scrollStore, useSetapakStore } from "@/lib/store";
-import { useCopy } from "@/lib/useCopy";
 
 const FADE_MS = 1800;
 
@@ -31,27 +29,19 @@ function trackFor(era: EraId): MediaEntry | undefined {
   return audios[0];
 }
 
-/** Default mati. Saat dinyalakan, volume naik perlahan; berganti track dengan cross-fade mengikuti tahun. */
+/** Default mati. Saat dinyalakan, volume naik perlahan; berganti track dengan cross-fade mengikuti tahun. Hanya on/off tanpa slider volume. */
 export function AmbientAudio() {
-  const { t } = useCopy();
   const pathname = usePathname();
   const sound = useSetapakStore((s) => s.sound);
-  const volume = useSetapakStore((s) => s.volume);
-  const setVolume = useSetapakStore((s) => s.setVolume);
   const [era, setEra] = useState<EraId>(() => eraAtYear(sortedEvents, scrollStore.getState().year));
   const current = useRef<HTMLAudioElement | null>(null);
   const currentSrc = useRef<string | null>(null);
-  const volRef = useRef(volume);
+  const acRef = useRef<AudioContext | null>(null);
 
   useEffect(() => scrollStore.subscribe((s) => setEra(eraAtYear(sortedEvents, s.year))), []);
 
   const track = audios.length ? trackFor(era) : undefined;
   const wanted = sound && track && pathname === "/" ? track.src : null;
-
-  useEffect(() => {
-    volRef.current = volume;
-    if (current.current) current.current.volume = volume;
-  }, [volume]);
 
   useEffect(() => {
     if (wanted === currentSrc.current) return;
@@ -80,8 +70,22 @@ export function AmbientAudio() {
     el.volume = 0;
     el.preload = "auto";
     current.current = el;
+    try {
+      const AC = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (AC) {
+        const ac = (acRef.current ??= new AC());
+        if (ac.state === "suspended") void ac.resume();
+        const srcNode = ac.createMediaElementSource(el);
+        const gainNode = ac.createGain();
+        // Boost rekaman lapangan yang aslinya pelan agar terdengar jelas dan hangat
+        gainNode.gain.value = 1.5;
+        srcNode.connect(gainNode).connect(ac.destination);
+      }
+    } catch {
+      /* fallback ke HTMLAudioElement standar dengan volume penuh 1.0 */
+    }
     el.play()
-      .then(() => fade(el, 0, volRef.current))
+      .then(() => fade(el, 0, 1))
       .catch(() => {
         /* autoplay ditolak: tunggu interaksi berikutnya */
       });
@@ -94,33 +98,5 @@ export function AmbientAudio() {
     []
   );
 
-  if (!wanted || !track) return null;
-
-  return (
-    <div className="panel-surface fixed bottom-4 left-4 z-40 flex items-center gap-2 rounded-full px-3 py-2 shadow-xl">
-      <Volume2 className="h-4 w-4 text-[var(--accent)]" aria-hidden />
-      <label className="sr-only" htmlFor="ambient-volume">
-        {t.header.soundOn}
-      </label>
-      <input
-        id="ambient-volume"
-        type="range"
-        min={0}
-        max={1}
-        step={0.05}
-        value={volume}
-        onChange={(e) => setVolume(Number(e.target.value))}
-        className="h-1 w-24 accent-[#e7b75f]"
-      />
-      <a
-        href={track.sourceUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="hidden max-w-[180px] truncate font-mono text-[10px] opacity-75 hover:text-[var(--accent)] sm:block"
-        title={`${track.author} · ${track.license}`}
-      >
-        {track.author} · {track.license}
-      </a>
-    </div>
-  );
+  return null;
 }

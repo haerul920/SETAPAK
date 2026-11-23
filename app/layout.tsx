@@ -82,7 +82,7 @@ export default function RootLayout({
     name: "SETAPAK (Situs Edukasi Tentang Aneka Peninggalan Kebudayaan)",
     url: siteUrl,
     description:
-      "Guliran waktu interaktif cagar budaya Indonesia dari 1,65 juta tahun lalu hingga 2026.",
+      "Linimasa interaktif cagar budaya Indonesia dari 1,65 juta tahun lalu hingga 2026.",
     inLanguage: ["id-ID"],
     author: {
       "@type": "Organization",

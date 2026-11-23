@@ -136,11 +136,13 @@ export function ShaderSky({ layout }: { layout: TimelineLayout }) {
         // langit bergerak lambat: render paling banyak 30 kali per detik (dan 15 saat guliran diam),
         // separuh beban GPU dibanding setiap frame tanpa selisih yang terlihat
         const { y, velocity } = scrollStore.getState();
-        // saat guliran cepat langit tidak diperhatikan: 15 fps; saat frame halaman tertinggal (> 40 ms)
-        // shader melewatkan satu frame supaya GPU sempat mengejar, bukan menumpuk antrean perintah
-        const fast = Math.abs(velocity) > 1500;
-        const gap = fast || (Math.abs(velocity) < 5 && now - lastPointer > 1500) ? 62 : 31;
-        const late = now - prevTick > 40;
+        // saat guliran cepat langit cukup 12 fps agar anggaran GPU fokus ke kelancaran guliran;
+        // saat diam (tanpa gulir dan tanpa gerakan kursor), 10 fps sudah sangat halus untuk awan/kabut
+        const absV = Math.abs(velocity);
+        const fast = absV > 700;
+        const idle = absV < 5 && now - lastPointer > 1200;
+        const gap = fast ? 84 : idle ? 96 : 42;
+        const late = now - prevTick > 38;
         prevTick = now;
         if ((late && now - lastFrame < 200) || now - lastFrame < gap) return;
         lastFrame = now;

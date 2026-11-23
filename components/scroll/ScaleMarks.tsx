@@ -7,21 +7,33 @@ import { useCopy } from "@/lib/useCopy";
 
 /**
  * Garis skala lokal di tepi kanan konten (tanda tiap satuan bulat, label tiap tanda ke-5)
- * dan garis batas segmen "Waktu melambat: 1 layar = k tahun" (dihitung dari skala).
+ * dan garis batas segmen "Waktu melambat: 1 layar = k tahun" (divirtualisasi dengan lo..hi).
  */
-export const ScaleMarks = memo(function ScaleMarks({ layout, viewport }: { layout: TimelineLayout; viewport: number }) {
+export const ScaleMarks = memo(function ScaleMarks({
+  layout,
+  viewport,
+  lo = 0,
+  hi = layout.total,
+}: {
+  layout: TimelineLayout;
+  viewport: number;
+  lo?: number;
+  hi?: number;
+}) {
   const { t, lang } = useCopy();
+  const visibleTicks = layout.ticks.filter((tk) => tk.y >= lo && tk.y <= hi);
+  const visibleSegments = layout.segmentMarks.filter((m) => m.y >= lo - 200 && m.y <= hi + 200);
   return (
     <>
-      <div className="pointer-events-none absolute inset-y-0 right-2 w-16 md:right-16" aria-hidden>
-        {layout.ticks.map((tk) => (
+      <div className="pointer-events-none absolute inset-y-0 right-1.5 w-14 md:right-16" aria-hidden>
+        {visibleTicks.map((tk) => (
           <div key={tk.year} className="absolute right-0 flex items-center gap-1.5" style={{ top: tk.y, transform: "translateY(-50%)" }}>
             {tk.major && <span className="whitespace-nowrap font-mono text-[9px] opacity-55 md:text-[10px]">{tickLabel(tk.year, lang)}</span>}
             <span className={tk.major ? "h-px w-3 bg-current opacity-50" : "h-px w-1.5 bg-current opacity-25"} />
           </div>
         ))}
       </div>
-      {layout.segmentMarks.map((m) => {
+      {visibleSegments.map((m) => {
         const k = yearsPerScreen(layout.scale, m.segment.from + 1e-6, viewport);
         const label = k >= 10 ? groupDigits(k, lang) : String(k).replace(".", lang === "id" ? "," : ".");
         return (

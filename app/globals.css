@@ -129,7 +129,7 @@ html.lenis body {
   animation: scroll-cue 1.8s ease-in-out infinite;
 }
 
-/* Mode tanpa animasi: toggle pengguna (data-motion=off) dan preferensi sistem */
+/* Mode tanpa animasi hanya berlaku jika atribut data-motion=off dipasang secara eksplisit */
 html[data-motion="off"] *,
 html[data-motion="off"] *::before,
 html[data-motion="off"] *::after {
@@ -137,16 +137,6 @@ html[data-motion="off"] *::after {
   animation-iteration-count: 1 !important;
   transition-duration: 0.001ms !important;
   scroll-behavior: auto !important;
-}
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
-  }
 }
 
 /* MapLibre: selaraskan kontrol dengan palet gelap */
@@ -200,16 +190,18 @@ html[data-motion="off"] *::after {
   }
 }
 
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
+/* Sembunyikan seluruh tampilan scrollbar di website dan di laci detail agar elegan, tetapi tetap bisa digulir */
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
-::-webkit-scrollbar-track {
-  background: #0d0b09;
-}
-::-webkit-scrollbar-thumb {
-  background: #342c23;
-  border-radius: 9999px;
+::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 /* ------------------------------------------------------------------ */

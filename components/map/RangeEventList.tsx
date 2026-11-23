@@ -1,8 +1,11 @@
 "use client";
 
-import { Info, MapPin, PanelRightClose, Volume2, VolumeX } from "lucide-react";
+import { Info, Volume2, VolumeX } from "lucide-react";
+import { motion } from "motion/react";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useLenisContainer } from "@/components/layout/SmoothScrollProvider";
 import { siteBySlug, type TimelineEvent } from "@/data";
+import { gsap, ScrollTrigger, useGSAP } from "@/lib/gsap";
 import { localizeEvent, localizeSite } from "@/lib/i18n";
 import { imagesFor, srcFor } from "@/lib/media";
 import { usePetaStore } from "@/lib/peta-store";
@@ -17,10 +20,10 @@ import { EVENT_ICON } from "./pins";
 const PAGE = 60;
 
 /**
- * Daftar kronologis peristiwa di rentang aktif (docs/PETA_WAKTU.md bagian 4). Hover baris
- * menyorot pin, klik baris otomatis memilih situs dan mengarahkan peta ke lokasi peristiwa.
+ * Daftar kronologis peristiwa di rentang aktif dengan Lenis smooth scroll, GSAP + ScrollTrigger
+ * reveal, dan animasi hover Motion.
  */
-export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; onClose?: () => void }) {
+export function RangeEventList({ events }: { events: TimelineEvent[] }) {
   const { t, lang } = useCopy();
   const openEvent = useSetapakStore((s) => s.openEvent);
   const setHoverSite = usePetaStore((s) => s.setHoverSite);
@@ -33,14 +36,38 @@ export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; o
   const [canSpeak, setCanSpeak] = useState(false);
   useEffect(() => setCanSpeak(speechSupported()), []);
   const box = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
+  useLenisContainer(box, listRef);
   const sitesCount = useMemo(() => new Set(events.map((e) => e.siteSlug)).size, [events]);
+
+  // GSAP + ScrollTrigger pada kontainer daftar peristiwa
+  useGSAP(
+    () => {
+      if (!box.current || !listRef.current) return;
+      const items = listRef.current.querySelectorAll<HTMLElement>("li[data-ev-row]");
+      if (!items.length) return;
+      gsap.fromTo(
+        Array.from(items).slice(0, 14),
+        { opacity: 0, y: 12 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.38,
+          stagger: 0.025,
+          ease: "power2.out",
+          overwrite: "auto",
+        }
+      );
+      ScrollTrigger.refresh();
+    },
+    { dependencies: [events], scope: listRef }
+  );
 
   const handleSelectEvent = (e: TimelineEvent) => {
     const site = e.siteSlug ? siteBySlug[e.siteSlug] : undefined;
     if (site) {
       select(site.slug, e.id);
       flyTo(site.coords.lat, site.coords.lng, 8);
-      // Jika di layar sempit / sheet sedang terbuka, tutup sheet agar peta langsung terlihat
       if (usePetaStore.getState().sheet === "list") {
         setSheet("none");
       }
@@ -75,35 +102,31 @@ export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; o
             {t.peta.count(events.length, sitesCount)}
           </p>
         </div>
-        {onClose && (
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label={t.close}
-            title={t.close}
-            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-current/20 hover:border-[var(--accent)] hover:bg-current/10 transition-colors"
-          >
-            <PanelRightClose className="h-4 w-4" aria-hidden />
-          </button>
-        )}
       </header>
-      <div ref={box} className="min-h-0 flex-1 overflow-y-auto overscroll-contain" data-lenis-prevent onScroll={(e) => {
-        const el = e.currentTarget;
-        if (el.scrollTop + el.clientHeight > el.scrollHeight - 240) setShown((n) => Math.min(events.length, n + PAGE));
-      }}>
+      <div
+        ref={box}
+        className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
+        data-lenis-prevent
+        onScroll={(e) => {
+          const el = e.currentTarget;
+          if (el.scrollTop + el.clientHeight > el.scrollHeight - 240) setShown((n) => Math.min(events.length, n + PAGE));
+        }}
+      >
         {events.length === 0 ? (
           <p className="p-4 text-sm opacity-80">{t.peta.empty}</p>
         ) : (
-          <ul className="divide-y divide-current/10">
+          <ul ref={listRef} className="divide-y divide-current/10">
             {events.slice(0, shown).map((e) => {
               const site = e.siteSlug ? siteBySlug[e.siteSlug] : undefined;
               const Icon = EVENT_ICON[e.type];
               const loc = localizeEvent(e, lang);
               const photo = e.siteSlug ? imagesFor(e.siteSlug, ["hero", "gallery", "then"])[0] : undefined;
               return (
-                <li key={e.id} className={cn("group relative", selectedEv === e.id && "bg-[var(--accent)]/15")}>
-                  <button
+                <li key={e.id} data-ev-row className={cn("group relative transition-colors", selectedEv === e.id && "bg-[var(--accent)]/15")}>
+                  <motion.button
                     type="button"
+                    whileHover={{ x: 3 }}
+                    transition={{ type: "spring", stiffness: 450, damping: 28 }}
                     onClick={() => handleSelectEvent(e)}
                     onPointerEnter={() => setHoverSite(e.siteSlug)}
                     onPointerLeave={() => setHoverSite(null)}
@@ -114,7 +137,7 @@ export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; o
                   >
                     {photo ? (
                       // eslint-disable-next-line @next/next/no-img-element
-                      <img src={srcFor(photo, 640)} alt="" loading="lazy" width={56} height={40} className="h-10 w-14 shrink-0 rounded object-cover" />
+                      <img src={srcFor(photo, 640)} alt="" loading="lazy" width={56} height={40} className="h-10 w-14 shrink-0 rounded object-cover transition-transform duration-300 group-hover:scale-105" />
                     ) : (
                       <span className="h-10 w-14 shrink-0 rounded bg-current/10" aria-hidden />
                     )}
@@ -131,9 +154,11 @@ export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; o
                         </span>
                       )}
                     </span>
-                  </button>
-                  <button
+                  </motion.button>
+                  <motion.button
                     type="button"
+                    whileHover={{ scale: 1.12 }}
+                    whileTap={{ scale: 0.9 }}
                     onClick={(ev) => {
                       ev.stopPropagation();
                       openEvent(e.id);
@@ -143,7 +168,7 @@ export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; o
                     title={t.peta.detail}
                   >
                     <Info className="h-4 w-4" aria-hidden />
-                  </button>
+                  </motion.button>
                 </li>
               );
             })}
@@ -153,15 +178,17 @@ export function RangeEventList({ events, onClose }: { events: TimelineEvent[]; o
       </div>
       {events.length > 0 && canSpeak && (
         <footer className="shrink-0 border-t border-current/10 p-2">
-          <button
+          <motion.button
             type="button"
+            whileHover={{ scale: 1.03 }}
+            whileTap={{ scale: 0.96 }}
             onClick={() => toggleRead(events.find((x) => x.id === selectedEv) ?? events[0])}
             className="inline-flex items-center gap-1.5 rounded-full border border-current/25 px-3 py-1.5 text-xs hover:border-[var(--accent)]"
             aria-pressed={reading !== null}
           >
             {reading ? <VolumeX className="h-4 w-4" aria-hidden /> : <Volume2 className="h-4 w-4" aria-hidden />}
             {reading ? t.peta.readStop : t.peta.readAloud}
-          </button>
+          </motion.button>
         </footer>
       )}
     </section>
