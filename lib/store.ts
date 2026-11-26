@@ -36,7 +36,7 @@ const safeStorage: StateStorage = {
 /* ------------------------------------------------------------------ */
 
 interface Settings {
-  lang: Language;
+  lang: "id";
   noMotion: boolean;
   sound: boolean;
   volume: number;
@@ -80,7 +80,7 @@ export const useSetapakStore = create<SetapakState>()(
       lang: "id",
       noMotion: false,
       sound: false,
-      volume: 0.5,
+      volume: 1,
       openEventId: null,
       openTraceId: null,
       openBubbleId: null,
@@ -88,9 +88,9 @@ export const useSetapakStore = create<SetapakState>()(
       activeClusterId: null,
       autoPlay: false,
       autoSpeed: 1,
-      setLang: (lang) => {
-        set({ lang });
-        if (typeof document !== "undefined") document.documentElement.lang = lang;
+      setLang: () => {
+        // Mode satu bahasa (Bahasa Indonesia)
+        if (typeof document !== "undefined") document.documentElement.lang = "id";
       },
       setNoMotion: (noMotion) => set({ noMotion }),
       setSound: (sound) => set({ sound }),
@@ -105,10 +105,10 @@ export const useSetapakStore = create<SetapakState>()(
     }),
     {
       name: "setapak-v3",
-      version: 1,
+      version: 2,
       storage: createJSONStorage(() => safeStorage),
       skipHydration: true,
-      partialize: (s): Settings => ({ lang: s.lang, noMotion: s.noMotion, sound: s.sound, volume: s.volume }),
+      partialize: (s): Settings => ({ lang: "id", noMotion: false, sound: s.sound, volume: 1 }),
     }
   )
 );
@@ -134,38 +134,23 @@ export interface ScrollFrame {
 export const scrollStore = createStore<ScrollFrame>(() => ({ y: 0, year: -1_650_000, velocity: 0, total: 1, viewport: 900 }));
 
 /* ------------------------------------------------------------------ */
-/* Gerak dikurangi                                                      */
+/* Gerak animasi: selalu aktif secara default                           */
 /* ------------------------------------------------------------------ */
 
-const reducedQuery = "(prefers-reduced-motion: reduce)";
-function subscribeReduced(cb: () => void): () => void {
-  if (typeof window === "undefined" || !window.matchMedia) return () => undefined;
-  const mq = window.matchMedia(reducedQuery);
-  mq.addEventListener("change", cb);
-  return () => mq.removeEventListener("change", cb);
-}
-function getReduced(): boolean {
-  if (typeof window === "undefined" || !window.matchMedia) return false;
-  return window.matchMedia(reducedQuery).matches;
-}
-
-/** Gabungan prefers-reduced-motion sistem dan toggle "Tanpa Animasi". */
 export function useReducedMotion(): boolean {
-  const system = useSyncExternalStore(subscribeReduced, getReduced, () => false);
-  const toggle = useSetapakStore((s) => s.noMotion);
-  return system || toggle;
+  return false;
 }
 
 /** Versi non-hook untuk dipakai di dalam callback animasi. */
 export function isMotionReduced(): boolean {
-  return getReduced() || useSetapakStore.getState().noMotion;
+  return false;
 }
 
 /* ------------------------------------------------------------------ */
 /* Lebar layar                                                          */
 /* ------------------------------------------------------------------ */
 
-const mobileQuery = "(max-width: 767px)";
+const mobileQuery = "(max-width: 1023px)";
 function subscribeMobile(cb: () => void): () => void {
   if (typeof window === "undefined" || !window.matchMedia) return () => undefined;
   const mq = window.matchMedia(mobileQuery);
@@ -173,7 +158,7 @@ function subscribeMobile(cb: () => void): () => void {
   return () => mq.removeEventListener("change", cb);
 }
 
-/** true di bawah 768 px. Di server dianggap null (belum diketahui). */
+/** true di bawah 1024 px (HP dan tablet vertikal memakai kolom tunggal agar kartu tidak bertumpuk). Di server dianggap null. */
 export function useIsMobile(): boolean | null {
   return useSyncExternalStore(
     subscribeMobile,

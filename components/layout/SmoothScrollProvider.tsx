@@ -1,7 +1,7 @@
 "use client";
 
 import Lenis from "lenis";
-import { useEffect } from "react";
+import { useEffect, useRef, type RefObject } from "react";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { useReducedMotion } from "@/lib/store";
 
@@ -26,6 +26,42 @@ export function getLenis(): Lenis | null {
   return lenis;
 }
 
+/**
+ * Pasang Lenis smooth scroll pada kontainer internal (mis. daftar peristiwa di halaman Peta Waktu),
+ * disinkronkan dengan gsap.ticker dan ScrollTrigger.update.
+ */
+export function useLenisContainer(
+  wrapperRef: RefObject<HTMLElement | null>,
+  contentRef?: RefObject<HTMLElement | null>,
+  active = true
+): RefObject<Lenis | null> {
+  const instanceRef = useRef<Lenis | null>(null);
+  useEffect(() => {
+    if (!active) return;
+    const wrapper = wrapperRef.current;
+    if (!wrapper) return;
+    const content = contentRef?.current ?? (wrapper.firstElementChild as HTMLElement | null) ?? wrapper;
+    const sub = new Lenis({
+      wrapper,
+      content,
+      lerp: 0.12,
+      smoothWheel: true,
+      wheelMultiplier: 0.95,
+      touchMultiplier: 1.15,
+    });
+    instanceRef.current = sub;
+    sub.on("scroll", ScrollTrigger.update);
+    const tick = (time: number) => sub.raf(time * 1000);
+    gsap.ticker.add(tick);
+    return () => {
+      gsap.ticker.remove(tick);
+      sub.destroy();
+      instanceRef.current = null;
+    };
+  }, [wrapperRef, contentRef, active]);
+  return instanceRef;
+}
+
 export function SmoothScrollProvider({ children }: { children: React.ReactNode }) {
   const reduced = useReducedMotion();
 
@@ -35,7 +71,7 @@ export function SmoothScrollProvider({ children }: { children: React.ReactNode }
       return;
     }
     document.documentElement.dataset.motion = "on";
-    const instance = new Lenis({ lerp: 0.09, smoothWheel: true, touchMultiplier: 1.2 });
+    const instance = new Lenis({ lerp: 0.1, smoothWheel: true, wheelMultiplier: 0.95, touchMultiplier: 1.15 });
     lenis = instance;
     instance.on("scroll", ScrollTrigger.update);
     const tick = (time: number) => instance.raf(time * 1000);

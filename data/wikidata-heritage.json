@@ -1,27 +1,5 @@
 [
   {
-    "id": "wd-Q7312138",
-    "name": "Prasasti Karang Berahi",
-    "nameEn": null,
-    "year": 692,
-    "yearPrecision": "year",
-    "yearLabel": "692",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.0601,
-      "lng": 102.46948
-    },
-    "province": "Jambi",
-    "category": "prasasti",
-    "heritage": false,
-    "image": "Prasasti Karang Berahi.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q7312138",
-    "wikipedia": "https://id.wikipedia.org/wiki/Prasasti_Karang_Berahi",
-    "summary": "Prasasti Karang Berahi adalah sebuah prasasti dari zaman kerajaan Sriwijaya yang ditemukan pada tahun 1904 oleh Kontrolir L.M. Berkhout di tepian Batang Merangin.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q4251759",
     "name": "Prasasti Plumpungan",
     "nameEn": "Plumpungan Inscription",
@@ -40,28 +18,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q4251759",
     "wikipedia": "https://id.wikipedia.org/wiki/Prasasti_Plumpungan",
     "summary": "Prasasti Plumpungan atau Prasasti Hampran adalah objek kepurbakalaan berupa batu bertulis yang berada di Dukuh Plumpungan, Kelurahan Kauman Kidul, Kecamatan Sidorejo, Kota Salatiga, Provinsi Jawa Tengah.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q31172725",
-    "name": "Masjid Kuno Gunung Pujut",
-    "nameEn": null,
-    "year": 1008,
-    "yearPrecision": "year",
-    "yearLabel": "1008",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.80983,
-      "lng": 116.2994
-    },
-    "province": "Nusa Tenggara Barat",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q31172725",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Lama_Gunung_Pujut",
-    "summary": "Masjid Lama Gunung Pujut adalah sebuah masjid yang terletak di Kabupaten Lombok Tengah, Provinsi Nusa Tenggara Barat.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -176,28 +132,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q19728975",
-    "name": "Masjid Sekayu",
-    "nameEn": "Semarang Sekayu Mosque",
-    "year": 1413,
-    "yearPrecision": "year",
-    "yearLabel": "1413",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.98165,
-      "lng": 110.41593
-    },
-    "province": "Jawa Tengah",
-    "category": "islam",
-    "heritage": false,
-    "image": "Pemugaran ke 5 Masjid Sekayu.png",
-    "wikidata": "https://www.wikidata.org/wiki/Q19728975",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Sekayu_Semarang",
-    "summary": "Masjid Sekayu di Jawa Tengah tercatat berdiri sekitar 1413.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q4265576",
     "name": "Masjid Ampel",
     "nameEn": "Ampel Mosque",
@@ -264,28 +198,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q18530013",
-    "name": "Masjid Hunto Sultan Amai",
-    "nameEn": null,
-    "year": 1495,
-    "yearPrecision": "year",
-    "yearLabel": "1495",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 0.53409,
-      "lng": 123.05472
-    },
-    "province": "Gorontalo",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q18530013",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Hunto_Sultan_Amai",
-    "summary": "Masjid Hunto Sultan Amai adalah masjid tertua yang di Provinsi Gorontalo.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q86587935",
     "name": "Museum Rumah Bolon Adat Pematang Purba",
     "nameEn": "Bolon Pematang Purba Cultural House Museum",
@@ -304,28 +216,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q86587935",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Rumah_Bolon_Adat_Pematang_Purba",
     "summary": "Museum Rumah Bolon Adat Pematang Purba adalah sebuah museum yang juga merupakan Istana Raja Pematang Purba yang didirikan pada masa pemerintahan Tuan Rahalim, raja ke-12 Kerajaan Purba pada tahun 1864.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q3393529",
-    "name": "Masjid Sultan Suriansyah",
-    "nameEn": "Sultan Suriansyah Mosque",
-    "year": 1526,
-    "yearPrecision": "year",
-    "yearLabel": "1526",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.2943,
-      "lng": 114.576
-    },
-    "province": "Kalimantan Selatan",
-    "category": "islam",
-    "heritage": false,
-    "image": "Samping Masjid Suriansyah.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q3393529",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Sultan_Suriansyah",
-    "summary": "Masjid Sultan Suriansyah atau Masjid Kuin adalah sebuah masjid bersejarah di Kota Banjarmasin yang merupakan masjid tertua di Kalimantan Selatan.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -374,28 +264,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q45904157",
-    "name": "Benteng Inong Balee",
-    "nameEn": "Fort Inong Balee",
-    "year": 1599,
-    "yearPrecision": "year",
-    "yearLabel": "1599",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.86511,
-      "lng": 95.31432
-    },
-    "province": "Aceh",
-    "category": "benteng",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q45904157",
-    "wikipedia": "https://id.wikipedia.org/wiki/Benteng_Inong_Balee",
-    "summary": "Benteng Inong Balee adalah terletak di sebuah bukit kecil di sepanjang Teluk Krueng Raya yang menghadap ke Samudra India.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q134318980",
     "name": "Masjid Sulthoni Wotgaleh",
     "nameEn": "Sulthani Wotgalih Pathok Nagara Mosque",
@@ -440,28 +308,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q12497340",
-    "name": "Masjid Sultan Ternate",
-    "nameEn": "Sultan of Ternate Mosque",
-    "year": 1606,
-    "yearPrecision": "year",
-    "yearLabel": "1606",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 0.79847,
-      "lng": 127.38533
-    },
-    "province": "Maluku Utara",
-    "category": "islam",
-    "heritage": false,
-    "image": "Masjid-ternate.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q12497340",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Sultan_Ternate",
-    "summary": "Masjid Sultan Ternate adalah sebuah masjid yang terletak di kawasan Jalan Sultan Khairun, Kelurahan Soa Sio, Kecamatan Ternate Utara, Kota Ternate, Maluku Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q18343039",
     "name": "Masjid Tua Indrapuri",
     "nameEn": "Indrapuri Old Mosque",
@@ -481,28 +327,6 @@
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Tua_Indra_Puri",
     "summary": "Masjid Tua Indrapuri adalah sebuah bangunan bersejarah bekas Istana dan candi dari Kerajaan Lamuri sekitar abad ke-12 Masehi dan merupakan tempat pemujaan sebelum agama Islam masuk.",
     "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q105219938",
-    "name": "Masjid Beuracan",
-    "nameEn": "Beuracan Mosque",
-    "year": 1626,
-    "yearPrecision": "year",
-    "yearLabel": "1626",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.24065,
-      "lng": 96.22562
-    },
-    "province": "Aceh",
-    "category": "islam",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q105219938",
-    "wikipedia": null,
-    "summary": "Masjid Beuracan di Aceh tercatat berdiri sekitar 1626.",
-    "summarySource": "templat",
     "status": "perlu-cek"
   },
   {
@@ -634,28 +458,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q43770908",
     "wikipedia": "https://id.wikipedia.org/wiki/Pura_Dalem_Jagaraga",
     "summary": "Pura Dalem Jagaraga disebut juga Pura Dalem Segara Madhu merupakan sebuah pura yang terletak di Desa Jagaraga, Kecamatan Sawan, Buleleng, sekitar 11 km sebelah timur Kota Singaraja, di pinggir jalan jurusan Singaraja-Sawan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12484003",
-    "name": "Gereja Tugu",
-    "nameEn": "Tugu Church",
-    "year": 1670,
-    "yearPrecision": "year",
-    "yearLabel": "1670",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.1257,
-      "lng": 106.92374
-    },
-    "province": "DKI Jakarta",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12484003",
-    "wikipedia": "https://id.wikipedia.org/wiki/GPIB_Tugu_Jakarta",
-    "summary": "Gereja Tugu adalah salah satu gereja tertua di Indonesia terletak di Kampung Tugu, Jakarta Utara.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -946,28 +748,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q126126116",
-    "name": "Museum Benteng Vredeburg Yogyakarta",
-    "nameEn": "Museum of Fort Vredeburg",
-    "year": 1760,
-    "yearPrecision": "year",
-    "yearLabel": "1760",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.79946,
-      "lng": 110.36604
-    },
-    "province": "DI Yogyakarta",
-    "category": "benteng",
-    "heritage": false,
-    "image": "Fort Vredeburg, Yogyakarta, Indonesia.JPG",
-    "wikidata": "https://www.wikidata.org/wiki/Q126126116",
-    "wikipedia": null,
-    "summary": "Museum Benteng Vredeburg Yogyakarta di DI Yogyakarta tercatat berdiri sekitar 1760.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q19646040",
     "name": "Masjid Angke",
     "nameEn": "Angke Mosque",
@@ -1034,50 +814,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q65213902",
-    "name": "Puri Agung Kesiman",
-    "nameEn": null,
-    "year": 1779,
-    "yearPrecision": "year",
-    "yearLabel": "1779",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.64724,
-      "lng": 115.24041
-    },
-    "province": "Bali",
-    "category": "keraton",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65213902",
-    "wikipedia": "https://id.wikipedia.org/wiki/Puri_Agung_Kesiman",
-    "summary": "Puri Agung Kesiman adalah salah satu puri Kerajaan Badung dan kompleks bangunan puri tersebut telah ditetapkan sebagai bangunan cagar budaya nasional sesuai SK Menteri No. PM.06/PW.007/MKP/2010.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16773690",
-    "name": "Benteng Kuto Besak",
-    "nameEn": "Kuto Besak",
-    "year": 1780,
-    "yearPrecision": "year",
-    "yearLabel": "1780",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.99208,
-      "lng": 104.75946
-    },
-    "province": "Sumatera Selatan",
-    "category": "benteng",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q16773690",
-    "wikipedia": "https://id.wikipedia.org/wiki/Benteng_Kuto_Besak",
-    "summary": "Kuto Besak atau yang secara tautologis sering disebut Benteng Kuto Besak adalah salah satu peninggalan bersejarah yang terdapat di Kota Palembang, Sumatera Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q17999304",
     "name": "Benteng Baluwerti Keraton Yogyakarta",
     "nameEn": "Fort Baluwerti",
@@ -1118,50 +854,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q3386677",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Agung_Sumenep",
     "summary": "Masjid Agung Sumenep atau lebih dikenal dengan nama Masjid Jamik Sumenep adalah sebuah masjid yang berada di Kabupaten Sumenep, Jawa Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q51696483",
-    "name": "Benteng Tabanio",
-    "nameEn": "Fort Tabanio",
-    "year": 1791,
-    "yearPrecision": "year",
-    "yearLabel": "1791",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.75847,
-      "lng": 114.611
-    },
-    "province": "Kalimantan Selatan",
-    "category": "benteng",
-    "heritage": false,
-    "image": "Denah Fort Tabanio.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q51696483",
-    "wikipedia": "https://id.wikipedia.org/wiki/Benteng_Tabanio",
-    "summary": "Benteng Tabanio adalah bekas benteng historis sebagai pusat pertahanan militer Belanda yang terletak di Distrik Tabanio, Kabupaten Tanah Laut, Kalimantan Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q131618356",
-    "name": "Masjid As-Shalihin",
-    "nameEn": "As-Shalihin Mosque",
-    "year": 1800,
-    "yearPrecision": "year",
-    "yearLabel": "1800",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.61101,
-      "lng": 115.3901
-    },
-    "province": "Kalimantan Selatan",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q131618356",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_As-Shalihin",
-    "summary": "Masjid As-Shalihin adalah sebuah masjid yang terletak di Kabupaten Hulu Sungai Tengah, Provinsi Kalimantan Selatan, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -1562,28 +1254,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q122224442",
-    "name": "Benteng Martello",
-    "nameEn": "Fort Martello",
-    "year": 1850,
-    "yearPrecision": "year",
-    "yearLabel": "1850",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.02424,
-      "lng": 106.74521
-    },
-    "province": "DKI Jakarta",
-    "category": "benteng",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q122224442",
-    "wikipedia": "https://id.wikipedia.org/wiki/Benteng_Martello",
-    "summary": "Benteng Martello adalah sebuah benteng yang berada di Pulau Kelor, Kepulauan Seribu, Jakarta.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12497310",
     "name": "Masjid Muhammadan",
     "nameEn": "Muhammadan Mosque",
@@ -1624,50 +1294,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12497269",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Al-Osmani",
     "summary": "Masjid Al-Osmani adalah sebuah masjid di Medan, Sumatera Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65211310",
-    "name": "Rumah Adat Dalam Loka",
-    "nameEn": "Dalam Loka",
-    "year": 1855,
-    "yearPrecision": "year",
-    "yearLabel": "1855",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.50443,
-      "lng": 117.42742
-    },
-    "province": "",
-    "category": "keraton",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65211310",
-    "wikipedia": "https://id.wikipedia.org/wiki/Rumah_Adat_Dalam_Loka",
-    "summary": "Rumah Adat Dalam Loka adalah kediaman raja-raja yang berasal dari Kabupaten Sumbawa, Nusa Tenggara Barat.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16708013",
-    "name": "Museum dan Pabrik Gula Gondang Winangoen",
-    "nameEn": "Gondang Winangoen sugar refinery and museum",
-    "year": 1860,
-    "yearPrecision": "year",
-    "yearLabel": "1860",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.72206,
-      "lng": 110.56081
-    },
-    "province": "Jawa Tengah",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q16708013",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_dan_Pabrik_Gula_Gondang_Winangoen",
-    "summary": "Gondang Winangoen atau Museum Gula Jawa Tengah adalah museum pabrik gula yang terletak di Jl. Yogya-Solo KM 55, Desa Plawikan, Kecamatan Jogonalan, Kabupaten Klaten, Jawa Tengah.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -1892,94 +1518,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q61118350",
-    "name": "Masjid Lawang Kidul",
-    "nameEn": null,
-    "year": 1881,
-    "yearPrecision": "year",
-    "yearLabel": "1881",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.98094,
-      "lng": 104.77554
-    },
-    "province": "",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q61118350",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Lawang_Kidul",
-    "summary": "Masjid Lawang Kidul termasuk salah satu masjid tertua di Palembang, Sumatera Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q2376621",
-    "name": "Stasiun Madiun",
-    "nameEn": "Madiun railway station",
-    "year": 1882,
-    "yearPrecision": "year",
-    "yearLabel": "1882",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.61883,
-      "lng": 111.52438
-    },
-    "province": "Jawa Timur",
-    "category": "kolonial",
-    "heritage": true,
-    "image": "Gawangan Ukir St Madiun 2025.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2376621",
-    "wikipedia": "https://id.wikipedia.org/wiki/Stasiun_Madiun",
-    "summary": "Stasiun Madiun (MN) adalah stasiun kereta api kelas besar tipe A yang terletak di Madiun Lor, Manguharjo, Kota Madiun.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q64827235",
-    "name": "Gedung Bapperis",
-    "nameEn": null,
-    "year": 1883,
-    "yearPrecision": "year",
-    "yearLabel": "1883",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.54776,
-      "lng": 95.32085
-    },
-    "province": "Aceh",
-    "category": "kolonial",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q64827235",
-    "wikipedia": null,
-    "summary": "Gedung Bapperis di Aceh tercatat berdiri sekitar 1883.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q64827214",
-    "name": "Pendopo Gubernur",
-    "nameEn": null,
-    "year": 1883,
-    "yearPrecision": "year",
-    "yearLabel": "1883",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.54667,
-      "lng": 95.32028
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q64827214",
-    "wikipedia": null,
-    "summary": "Pendopo Gubernur di Aceh tercatat berdiri sekitar 1883.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q16951164",
     "name": "Paroki Katedral Medan",
     "nameEn": "Cathedral of the Immaculate Conception of the Blessed Virgin Mary",
@@ -2021,28 +1559,6 @@
     "wikipedia": null,
     "summary": "Masjid Agung Tasikmalaya di Jawa Barat tercatat berdiri pada dasawarsa 1880-an.",
     "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97195080",
-    "name": "Museum Budaya dan Sejarah Siak Balai Rung Sri",
-    "nameEn": null,
-    "year": 1886,
-    "yearPrecision": "year",
-    "yearLabel": "1886",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 0.79675,
-      "lng": 102.04496
-    },
-    "province": "Riau",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97195080",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Budaya_dan_Sejarah_Siak_Balai_Rung_Sri",
-    "summary": "Museum Budaya dan Sejarah Siak Balai Rung Sri adalah museum umum yang menempati gedung cagar budaya yang bernama Balai Kerapatan Tinggi Siak di Jl. Sultan Ismail.",
-    "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
   {
@@ -2134,28 +1650,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q61118353",
-    "name": "Mesjid Ki Merogan",
-    "nameEn": null,
-    "year": 1890,
-    "yearPrecision": "year",
-    "yearLabel": "1890",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.01498,
-      "lng": 104.75007
-    },
-    "province": "Sumatera Selatan",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q61118353",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Kiai_Muara_Ogan",
-    "summary": "Masjid Kiai Muara Ogan atau Masjid Ki Marogan adalah salah satu masjid tertua di Palembang, Sumatera Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499664",
     "name": "Museum Radya Pustaka",
     "nameEn": "Radya Pustaka Museum",
@@ -2241,28 +1735,6 @@
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Caringin",
     "summary": "Masjid Caringin terletak di Jalan Raya Carita KM 2, Desa Caringin, Kecamatan Labuan, Kabupaten Pandeglang, Provinsi Banten.",
     "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q135510634",
-    "name": "Kompleks Pabrik Gula Rejo Agung",
-    "nameEn": "Rejo Agung Sugar Factory Complex",
-    "year": 1894,
-    "yearPrecision": "year",
-    "yearLabel": "1894",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.60626,
-      "lng": 111.53147
-    },
-    "province": "Jawa Timur",
-    "category": "kolonial",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q135510634",
-    "wikipedia": null,
-    "summary": "Kompleks Pabrik Gula Rejo Agung di Jawa Timur tercatat berdiri sekitar 1894.",
-    "summarySource": "templat",
     "status": "perlu-cek"
   },
   {
@@ -2442,28 +1914,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q131374345",
-    "name": "Masjid Baitul A`la Lil-Mujahiddin",
-    "nameEn": null,
-    "year": 1899,
-    "yearPrecision": "year",
-    "yearLabel": "1899",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.36312,
-      "lng": 95.93757
-    },
-    "province": "Aceh",
-    "category": "islam",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q131374345",
-    "wikipedia": null,
-    "summary": "Masjid Baitul A`la Lil-Mujahiddin di Aceh tercatat berdiri sekitar 1899.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12483949",
     "name": "Gereja Katedral Makassar",
     "nameEn": "Sacred Heart Cathedral",
@@ -2552,28 +2002,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q106281128",
-    "name": "Gedung Menara",
-    "nameEn": null,
-    "year": 1903,
-    "yearPrecision": "year",
-    "yearLabel": "1903",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.54683,
-      "lng": 95.31647
-    },
-    "province": "Aceh",
-    "category": "kolonial",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q106281128",
-    "wikipedia": null,
-    "summary": "Gedung Menara di Aceh tercatat berdiri sekitar 1903.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q18347138",
     "name": "Masjid Agung Malang",
     "nameEn": "Great Mosque of Malang",
@@ -2592,72 +2020,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q18347138",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Agung_Malang",
     "summary": "Masjid Agung Malang merupakan sebuah masjid yang terletak di Kota Malang.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q115819402",
-    "name": "Museum Villa Yuliana",
-    "nameEn": null,
-    "year": 1905,
-    "yearPrecision": "year",
-    "yearLabel": "1905",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -4.34876,
-      "lng": 119.88644
-    },
-    "province": "Sulawesi Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q115819402",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Villa_Yuliana",
-    "summary": "Museum Villa Yuliana, dikenal juga sebagai Museum Latemmamala, merupakan bangunan peninggalan Belanda yang dialih fungsikan menjadi museum penyimpanan benda bersejarah.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q20426935",
-    "name": "Gedung Juang Tambun",
-    "nameEn": null,
-    "year": 1906,
-    "yearPrecision": "year",
-    "yearLabel": "1906",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.25926,
-      "lng": 107.05462
-    },
-    "province": "Jawa Barat",
-    "category": "kolonial",
-    "heritage": false,
-    "image": "Gedung Juang 45 Tambun.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q20426935",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gedung_Juang_Tambun",
-    "summary": "Gedung Juang Tambun adalah sebuah situs sejarah yang terletak di Kecamatan Tambun Selatan, Kabupaten Bekasi, Jawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q139987772",
-    "name": "Vihara Bodhisatva Karaniya Metta",
-    "nameEn": "Bodhisattva Karaniya Metta Temple",
-    "year": 1906,
-    "yearPrecision": "year",
-    "yearLabel": "1906",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.02366,
-      "lng": 109.34218
-    },
-    "province": "Kalimantan Barat",
-    "category": "candi",
-    "heritage": false,
-    "image": "Kelenteng Tri Darma Bhakti di Pontianak (2026) 01.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q139987772",
-    "wikipedia": "https://id.wikipedia.org/wiki/Vihara_Bodhisatva_Karaniya_Metta",
-    "summary": "Vihara Bodhisatva Karaniya Metta adalah wihara tertua di Kota Pontianak, Kalimantan Barat, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -2750,28 +2112,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q65213651",
-    "name": "Masjid Pulo Kambing",
-    "nameEn": null,
-    "year": 1911,
-    "yearPrecision": "year",
-    "yearLabel": "1911",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.10014,
-      "lng": 97.36447
-    },
-    "province": "Aceh",
-    "category": "islam",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65213651",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Tuo_Pulo_Kambing",
-    "summary": "Masjid Pulo Kambing atau Masjid Nurul Huda merupakan sebuah masjid tua di Aceh yang terletak di desa Pulo Kambing, Kluet Utara, Aceh Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q4022393",
     "name": "Masjid Cut Mutiah",
     "nameEn": "Cut Mutiah Mosque",
@@ -2813,72 +2153,6 @@
     "wikipedia": "https://id.wikipedia.org/wiki/Prasasti_Kuburajo_II",
     "summary": "Prasasti Kuburajo II adalah salah satu prasasti paninggalan dari maso Raja Adityawarman.",
     "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q8465860",
-    "name": "Museum Negeri Aceh",
-    "nameEn": "Aceh Museum",
-    "year": 1915,
-    "yearPrecision": "year",
-    "yearLabel": "1915",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.54858,
-      "lng": 95.32064
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Aceh.JPG",
-    "wikidata": "https://www.wikidata.org/wiki/Q8465860",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Aceh",
-    "summary": "Museum Aceh adalah sebuah museum etnografi dari suku bangsa asli yang mendiami Tanah Aceh.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65210564",
-    "name": "Gedung Bank Indonesia Aceh",
-    "nameEn": null,
-    "year": 1916,
-    "yearPrecision": "year",
-    "yearLabel": "1916",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.55858,
-      "lng": 95.31775
-    },
-    "province": "Aceh",
-    "category": "kolonial",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65210564",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gedung_Bank_Indonesia_Aceh",
-    "summary": "Gedung Bank Indonesia Aceh adalah bangunan berarsitektur kolonial peninggalan pemerintah Hindia Belanda yang terletak di Jalan Cut Mutia No. 15, Kota Banda Aceh.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q131375664",
-    "name": "Masjid Poteumeureuhom",
-    "nameEn": "Poteumeureuhom Mosque",
-    "year": 1916,
-    "yearPrecision": "year",
-    "yearLabel": "1916",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.36329,
-      "lng": 95.93781
-    },
-    "province": "Aceh",
-    "category": "islam",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q131375664",
-    "wikipedia": null,
-    "summary": "Masjid Poteumeureuhom di Aceh tercatat berdiri sekitar 1916.",
-    "summarySource": "templat",
     "status": "perlu-cek"
   },
   {
@@ -3058,28 +2332,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q12497324",
-    "name": "Masjid Raya Darussalam",
-    "nameEn": "Darussalam Great Mosque",
-    "year": 1925,
-    "yearPrecision": "year",
-    "yearLabel": "1925",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.5032,
-      "lng": 117.14782
-    },
-    "province": "Kalimantan Timur",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12497324",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Raya_Darussalam",
-    "summary": "Masjid Raya Darrusalam adalah masjid tua yang berlokasi di pusat Kota Samarinda, Provinsi Kalimantan Timur, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q106280168",
     "name": "Eks Geo Wehry & Co Padang",
     "nameEn": null,
@@ -3098,28 +2350,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q106280168",
     "wikipedia": "https://id.wikipedia.org/wiki/Gedung_Geo_Wehry_Padang",
     "summary": "Gedung Geo Wehry Padang adalah sebuah bangunan bersejarah dari masa Hindia Belanda yang terletak di Jalan Batang Arau, Kota Padang, Sumatera Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940338",
-    "name": "Museum Daerah Kabupaten Banggai Provinsi Sulawesi Tengah",
-    "nameEn": "Banggai Regency Museum",
-    "year": 1926,
-    "yearPrecision": "year",
-    "yearLabel": "1926",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.9462,
-      "lng": 122.79778
-    },
-    "province": "Sulawesi Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940338",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Daerah_Kabupaten_Banggai",
-    "summary": "Museum Daerah Kabupaten Banggai adalah museum umum tipe C yang mengoleksi berbagai peninggalan sejarah masyarakat Kabupaten Banggai.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -3146,28 +2376,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q138571540",
-    "name": "St. George church",
-    "nameEn": null,
-    "year": 1927,
-    "yearPrecision": "year",
-    "yearLabel": "1927",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.25673,
-      "lng": 112.74538
-    },
-    "province": "Jawa Timur",
-    "category": "kolonial",
-    "heritage": false,
-    "image": "St. George church, Surabaya.png",
-    "wikidata": "https://www.wikidata.org/wiki/Q138571540",
-    "wikipedia": null,
-    "summary": "St. George church di Jawa Timur tercatat berdiri sekitar 1927.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q3100067",
     "name": "Gedong Kirtya",
     "nameEn": null,
@@ -3190,28 +2398,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q86584463",
-    "name": "Museum Perjuangan TNI 45",
-    "nameEn": "Perjuangan TNI 45 Museum",
-    "year": 1928,
-    "yearPrecision": "year",
-    "yearLabel": "1928",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.58392,
-      "lng": 98.67414
-    },
-    "province": "Sumatera Utara",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q86584463",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Perjuangan_TNI",
-    "summary": "Museum Perjuangan TNI Kodam 1 Bukit Barisan merupakan museum yang terletak di Jalan Zainul Arifin no.8 Kelurahan Petisah Tengah, Kecamatan Petisah, Kota Medan, Provinsi Sumatera Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q117316981",
     "name": "Gereja GPIB Padang",
     "nameEn": null,
@@ -3230,28 +2416,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q117316981",
     "wikipedia": "https://id.wikipedia.org/wiki/GPIB_Efrata_Padang",
     "summary": "Gereja Protestan di Indonesia bagian Barat (GPIB) Jemaat Efrata atau dijuluki sebagai Gereja Ayam terletak di Jalan Bagindo Aziz Chan, Kota Padang, Sumatera Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q106282953",
-    "name": "Rumah Singgah Bung Karno",
-    "nameEn": null,
-    "year": 1930,
-    "yearPrecision": "year",
-    "yearLabel": "1930",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.94263,
-      "lng": 100.35996
-    },
-    "province": "Sumatera Barat",
-    "category": "kolonial",
-    "heritage": true,
-    "image": "Rumah Singgah Bung Karno (1960).jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q106282953",
-    "wikipedia": "https://id.wikipedia.org/wiki/Rumah_Singgah_Soekarno",
-    "summary": "Rumah Singgah Soekarno adalah sebuah cagar budaya berbentuk rumah yang pernah dihuni Soekarno selama tiga bulan di masa-masa awal Pendudukan Jepang.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -3296,28 +2460,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12473682",
     "wikipedia": "https://id.wikipedia.org/wiki/Gedung_Balai_Kota_Lama_Padang",
     "summary": "Gedung Balai Kota Lama Padang adalah bangunan berarsitektur kolonial peninggalan pemerintah Hindia Belanda yang terletak di Jalan Mohammad Yamin, Kota Padang, Sumatera Barat.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12483948",
-    "name": "Gereja Katedral Banjarmasin",
-    "nameEn": "Holy Family Cathedral, Banjarmasin",
-    "year": 1931,
-    "yearPrecision": "year",
-    "yearLabel": "1931",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.32463,
-      "lng": 114.591
-    },
-    "province": "Kalimantan Selatan",
-    "category": "kolonial",
-    "heritage": false,
-    "image": "Gereja Katedral Banjarmasin.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q12483948",
-    "wikipedia": "https://id.wikipedia.org/wiki/Katedral_Banjarmasin",
-    "summary": "Katedral Banjarmasin yang bernama resmi Gereja Katedral Keluarga Kudus, adalah sebuah gereja katedral Katolik yang menjadi pusat kedudukan dan takhta Keuskupan Banjarmasin, Kalimantan Selatan, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -3476,28 +2618,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q16172702",
-    "name": "Masjid Cipari",
-    "nameEn": null,
-    "year": 1934,
-    "yearPrecision": "year",
-    "yearLabel": "1934",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.15316,
-      "lng": 107.99792
-    },
-    "province": "",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q16172702",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Cipari",
-    "summary": "Masjid Jami' Cipari adalah salah satu masjid tertua di Kabupaten Garut, Provinsi Jawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12483950",
     "name": "Gereja Bunda Tujuh Kedukaan, Pandu",
     "nameEn": "Our Lady of the Seven Sorrows Church",
@@ -3542,28 +2662,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q97222348",
-    "name": "Masjid Tua Bungku",
-    "nameEn": null,
-    "year": 1935,
-    "yearPrecision": "year",
-    "yearLabel": "1935",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.54398,
-      "lng": 121.97084
-    },
-    "province": "Sulawesi Tengah",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97222348",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Tua_Bungku",
-    "summary": "Masjid Tua Bungku merupakan salah satu masjid tertua yang ada di Desa Marsaole Kec. Bungku Tengah, Kab. Morowali yang di bangun pada tahun 1835 atas prakarsa Raja Bungku VII yang bernama Kalili Mohammad Baba, yang dapat di tempuh dengan menggunakan kendaraan bermotor dari Kota Palu selama 7 jam.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499653",
     "name": "Museum Negeri Mpu Tantular",
     "nameEn": "Mpu Tantular Museum",
@@ -3582,50 +2680,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499653",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Negeri_Mpu_Tantular",
     "summary": "Museum Negeri Mpu Tantular adalah sebuah museum negeri yang berlokasi di kecamatan Buduran, Sidoarjo, Jawa Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q11042914",
-    "name": "Gedung Joang '45",
-    "nameEn": "Gedung Joang 45",
-    "year": 1938,
-    "yearPrecision": "year",
-    "yearLabel": "1938",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.18587,
-      "lng": 106.83655
-    },
-    "province": "DKI Jakarta",
-    "category": "kolonial",
-    "heritage": false,
-    "image": "Gedung Joang 45.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q11042914",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gedung_Joang_%2745",
-    "summary": "Gedung Joang '45 atau Museum Joang 45 adalah salah satu museum yang berada di Jakarta.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q137687252",
-    "name": "Gereja Katolik Maria Pertolongan Orang Kristen Sidikalang",
-    "nameEn": "Mary Help of Christians Catholic Church, Sidikalang.",
-    "year": 1938,
-    "yearPrecision": "year",
-    "yearLabel": "1938",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 2.75291,
-      "lng": 98.30607
-    },
-    "province": "Sumatera Utara",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q137687252",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gereja_Katolik_MPOK_Sidikalang",
-    "summary": "Gereja Maria Pertolongan Orang Kristen, Sidikalang adalah sebuah gereja paroki Katolik yang berlokasi di Kabupaten Dairi, Sumatera Utara, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -3674,138 +2728,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q28723617",
-    "name": "Masjid Agung Majalaya",
-    "nameEn": null,
-    "year": 1940,
-    "yearPrecision": "year",
-    "yearLabel": "1940",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.04944,
-      "lng": 107.76056
-    },
-    "province": "Jawa Barat",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q28723617",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Agung_Majalaya",
-    "summary": "Masjid Agung Majalaya adalah masjid yang terletak di Jalan Masjid Agung №13, Majalaya, Kabupaten Bandung, Jawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12498978",
-    "name": "Monumen Lapris",
-    "nameEn": null,
-    "year": 1945,
-    "yearPrecision": "decade",
-    "yearLabel": "1940-an",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -5.44875,
-      "lng": 119.48611
-    },
-    "province": "Sulawesi Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12498978",
-    "wikipedia": "https://id.wikipedia.org/wiki/Monumen_Lapris",
-    "summary": "Monumen Lapris merupakan sebuah monumen yang terletak di Takalar, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q2526021",
-    "name": "Ereveld Ancol",
-    "nameEn": "Ancol War Cemetery",
-    "year": 1946,
-    "yearPrecision": "year",
-    "yearLabel": "1946",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.11854,
-      "lng": 106.85479
-    },
-    "province": "DKI Jakarta",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Ancol.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2526021",
-    "wikipedia": "https://id.wikipedia.org/wiki/Ereveld_Ancol",
-    "summary": "Ereveld Ancol adalah sebuah pemakaman perang di Ancol, Jakarta, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q2523321",
-    "name": "Ereveld Candi",
-    "nameEn": "Candi War Cemetery",
-    "year": 1947,
-    "yearPrecision": "year",
-    "yearLabel": "1947",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.00699,
-      "lng": 110.40829
-    },
-    "province": "Jawa Tengah",
-    "category": "candi",
-    "heritage": false,
-    "image": "Ereveld Candi.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2523321",
-    "wikipedia": "https://id.wikipedia.org/wiki/Ereveld_Candi",
-    "summary": "Ereveld Candi adalah sebuah pemakaman perang di perbukitan Semarang, Jawa Tengah, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q5121752",
-    "name": "Ereveld Menteng Pulo",
-    "nameEn": "Menteng Pulo War Cemetery",
-    "year": 1947,
-    "yearPrecision": "year",
-    "yearLabel": "1947",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.22233,
-      "lng": 106.83948
-    },
-    "province": "DKI Jakarta",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Mentengpulo.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q5121752",
-    "wikipedia": "https://id.wikipedia.org/wiki/Ereveld_Menteng_Pulo",
-    "summary": "Ereveld Menteng Pulo adalah sebuah pemakaman perang yang terletak di Jalan Menteng Pulo RT 3/RW 12, Menteng Dalam, Tebet, Jakarta Selatan, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q973693",
-    "name": "Ereveld Pandu",
-    "nameEn": "Pandu War Cemetery",
-    "year": 1948,
-    "yearPrecision": "year",
-    "yearLabel": "1948",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.89924,
-      "lng": 107.59206
-    },
-    "province": "Jawa Barat",
-    "category": "lainnya",
-    "heritage": true,
-    "image": "Pandu Dutch Cemetery, Bandung, Indonesia.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q973693",
-    "wikipedia": "https://id.wikipedia.org/wiki/Ereveld_Pandu",
-    "summary": "Ereveld Pandu adalah sebuah pemakaman perang di Bandung, Jawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q19729373",
     "name": "Monumen Perjuangan TNI AU",
     "nameEn": null,
@@ -3828,50 +2750,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q1888347",
-    "name": "Ereveld Kalibanteng",
-    "nameEn": "Kalibanteng War Cemetery",
-    "year": 1949,
-    "yearPrecision": "year",
-    "yearLabel": "1949",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.00323,
-      "lng": 110.38402
-    },
-    "province": "Jawa Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Kalibanteng.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q1888347",
-    "wikipedia": "https://id.wikipedia.org/wiki/Ereveld_Kalibanteng",
-    "summary": "Ereveld Kalibanteng adalah sebuah pemakaman perang Belanda yang terletak di Jalan Siliwangi, Semarang, Jawa Tengah, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q2444786",
-    "name": "Ereveld Leuwigajah",
-    "nameEn": "Leuwigajah War Cemetery",
-    "year": 1949,
-    "yearPrecision": "year",
-    "yearLabel": "1949",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.90559,
-      "lng": 107.52922
-    },
-    "province": "Jawa Barat",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Leuwigaja.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2444786",
-    "wikipedia": "https://id.wikipedia.org/wiki/Ereveld_Leuwigajah",
-    "summary": "Ereveld Leuwigajah adalah sebuah pemakaman perang di luar Cimahi, Jawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12497329",
     "name": "Masjid Raya Makassar",
     "nameEn": "Great Mosque of Makassar",
@@ -3890,28 +2768,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12497329",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Raya_Makassar",
     "summary": "Masjid Raya Makassar merupakan sebuah masjid yang terletak di Makassar, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q4262432",
-    "name": "Keraton Sumedang Larang",
-    "nameEn": "Sumedang Larang Palace",
-    "year": 1950,
-    "yearPrecision": "year",
-    "yearLabel": "1950",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.86097,
-      "lng": 107.92082
-    },
-    "province": "Jawa Barat",
-    "category": "keraton",
-    "heritage": false,
-    "image": "Makuta Binokasih.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q4262432",
-    "wikipedia": "https://id.wikipedia.org/wiki/Keraton_Sumedang_Larang",
-    "summary": "Keraton Sumedang Larang adalah sebuah keraton yang dibangun di bekas kediaman raja Kusumadinata II atau juga dikenal sebagai Prabu Geusan Ulun yang berada di Jl. Prabu Geusan Ulun No. 40, Kabupaten Sumedang, Jawa Barat, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -4000,28 +2856,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q18396842",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Syuhada_Yogyakarta",
     "summary": "Masjid Syuhada atau Masjid Agung Kota Yogyakarta adalah sebuah bangunan masjid bersejarah di daerah Kotabaru, Gondokusuman, Kota Yogyakarta.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12503276",
-    "name": "Paroki Santo Yosef, Lawe Deski",
-    "nameEn": null,
-    "year": 1952,
-    "yearPrecision": "year",
-    "yearLabel": "1952",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.30592,
-      "lng": 97.95826
-    },
-    "province": "",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12503276",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gereja_Santo_Yosef,_Lawe_Desky",
-    "summary": "Paroki Santo Yosef, Lawe Desky adalah salah satu paroki di Keuskupan Agung Medan yang dilayani oleh para imam dari Serikat Sabda Allah.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -4136,28 +2970,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q6507227",
-    "name": "Museum Le Mayeur",
-    "nameEn": "Le Mayeur Museum",
-    "year": 1957,
-    "yearPrecision": "year",
-    "yearLabel": "1957",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.67501,
-      "lng": 115.26373
-    },
-    "province": "Bali",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q6507227",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Le_Mayeur",
-    "summary": "Museum Le Mayeur adalah salah satu museum yang berada di Jl. Hang Tuah,Sanur, Provinsi Bali, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q7384807",
     "name": "Masjid Agung Al-Azhar",
     "nameEn": "Al-Azhar Great Mosque",
@@ -4176,72 +2988,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q7384807",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Agung_Al-Azhar_Jakarta",
     "summary": "Masjid Agung Al-Azhar Jakarta adalah sebuah masjid yang berada di Kebayoran Baru, Jakarta Selatan, DKI Jakarta.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16874456",
-    "name": "Museum Perjuangan Bogor",
-    "nameEn": null,
-    "year": 1958,
-    "yearPrecision": "year",
-    "yearLabel": "1958",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.59289,
-      "lng": 106.78835
-    },
-    "province": "Jawa Barat",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q16874456",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Perjuangan_Bogor",
-    "summary": "Museum Perjuangan Bogor merupakan sebuah museum yang menyimpan koleksi benda-benda bersejarah dan cerita perjuangan para pahlawan, khususnya di Bogor.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16172832",
-    "name": "SMA Katolik Cor Jesu",
-    "nameEn": "Cor Jesu Senior High School",
-    "year": 1958,
-    "yearPrecision": "year",
-    "yearLabel": "1958",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.96835,
-      "lng": 112.63271
-    },
-    "province": "Jawa Timur",
-    "category": "lainnya",
-    "heritage": true,
-    "image": "Gedung Cor Jesu.webp",
-    "wikidata": "https://www.wikidata.org/wiki/Q16172832",
-    "wikipedia": "https://id.wikipedia.org/wiki/SMA_Katolik_Cor_Jesu_Malang",
-    "summary": "SMA Katolik Cor Jesu Malang yang dulunya sempat dikenal sebagai sebagai Zusterschool, merupakan sebuah Sekolah Menengah Atas Swasta Katolik yang berlokasi di Kota Malang.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q121140195",
-    "name": "Istana Batu Tulis",
-    "nameEn": null,
-    "year": 1963,
-    "yearPrecision": "year",
-    "yearLabel": "1963",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.62313,
-      "lng": 106.80882
-    },
-    "province": "Jawa Barat",
-    "category": "keraton",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q121140195",
-    "wikipedia": "https://id.wikipedia.org/wiki/Istana_Batu_Tulis",
-    "summary": "Istana Batu Tulis adalah salah satu dari enam istana kepresidenan yang dimiliki Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -4312,28 +3058,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q97242585",
-    "name": "Museum Bikon Blewut",
-    "nameEn": "Bikon Blewut Museum",
-    "year": 1965,
-    "yearPrecision": "year",
-    "yearLabel": "1965",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.66628,
-      "lng": 122.18436
-    },
-    "province": "Nusa Tenggara Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Bikon Blewut.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q97242585",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Bikon_Blewut",
-    "summary": "Museum Bikon Blewut adalah museum yang terletak di atas perbukitan desa Takaplager, Kecamatan Nita, Kabupaten Sikka, Nusa Tenggara Timur yang didirikan oleh Pater Dr. Theodor Verhoeven dan berada di dalam kompleks Seminari Tinggi St. Paulus Ledalero.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q108940621",
     "name": "Museum Keraton Sumenep",
     "nameEn": "Sumenep Palace Museum",
@@ -4400,50 +3124,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q61356784",
-    "name": "Museum Negeri Sulawesi Utara",
-    "nameEn": "South Sulawesi Museum",
-    "year": 1967,
-    "yearPrecision": "year",
-    "yearLabel": "1967",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 1.48826,
-      "lng": 124.84468
-    },
-    "province": "Sulawesi Utara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q61356784",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Negeri_Provinsi_Sulawesi_Utara",
-    "summary": "Museum Negeri Provinsi Sulawesi Utara adalah sebuah museum umum yang terletak di Jalan W. R. Supratman, Kelurahan Lawangirung, Kecamatan Wenang, Kota Manado.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12497253",
-    "name": "Masjid An-Nur Pekanbaru",
-    "nameEn": "An-Nur Great Mosque Pekanbaru",
-    "year": 1968,
-    "yearPrecision": "year",
-    "yearLabel": "1968",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 0.52667,
-      "lng": 101.45083
-    },
-    "province": "Riau",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12497253",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_An-Nur_Pekanbaru",
-    "summary": "Masjid An-Nur, secara resmi bernama Masjid Raya An-Nur adalah masjid bersejarah yang berada di Kota Pekanbaru, Provinsi Riau, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q25578630",
     "name": "Museum Brawijaya Malang",
     "nameEn": null,
@@ -4462,28 +3142,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q25578630",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Brawijaya",
     "summary": "Museum Brawijaya adalah sebuah museum militer yang berada di Malang, Jawa Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12503275",
-    "name": "Paroki Santo Yosef, Deli Tua",
-    "nameEn": null,
-    "year": 1968,
-    "yearPrecision": "year",
-    "yearLabel": "1968",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.81201,
-      "lng": 112.0192
-    },
-    "province": "Sumatera Utara",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12503275",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gereja_Santo_Yosep,_Delitua",
-    "summary": "Gereja Paroki Santo Yosep adalah paroki di bawah Keuskupan Agung Medan dan Ordo Fransiskan Konventual yang terletak di Kecamatan Deli Tua, Deli Serdang, Sumatera Utara",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -4576,28 +3234,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q13095241",
-    "name": "Museum Pusat TNI AU Dirgantara Mandala",
-    "nameEn": "Dirgantara Mandala Museum",
-    "year": 1969,
-    "yearPrecision": "year",
-    "yearLabel": "1969",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.79036,
-      "lng": 110.41738
-    },
-    "province": "DI Yogyakarta",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Ruang Pamer Museum Pusat TNI AU Dirgantara Mandala.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q13095241",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Pusat_TNI_AU_Dirgantara_Mandala",
-    "summary": "Museum Pusat TNI AU \"Dirgantara Mandala\" atau Museum Pesawat Terbang adalah museum gagasan TNI Angkatan Udara dan berisikan benda-benda koleksi sejarah, di mana sebagian besar berupa pesawat terbang yang pernah mengabdikan diri di lingkungan TNI AU.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q2558851",
     "name": "Erasmus Huis",
     "nameEn": "Erasmus House (Jakarta)",
@@ -4638,28 +3274,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499637",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Dewantara_Kirti_Griya",
     "summary": "Museum Tamansiswa Dewantara Kirti Griya merupakan museum peninggalan dari tokoh pendidikan Indonesia yaitu Ki Hadjar Dewantara yang berupa rumah dan pendapa.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65203951",
-    "name": "Museum Loka Budaya Universitas Cendrawasih",
-    "nameEn": "Heritage Cendrawasih University Museum",
-    "year": 1970,
-    "yearPrecision": "year",
-    "yearLabel": "1970",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.61064,
-      "lng": 140.66043
-    },
-    "province": "Papua",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65203951",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Loka_Budaya_Universitas_Cendrawasih",
-    "summary": "Museum Loka Budaya merupakan salah satu museum di Jayapura yang berada di Kawasan Universitas Cendrawasih di Abepura, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -4906,28 +3520,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q12497284",
-    "name": "Masjid Raya Baiturrahman Semarang",
-    "nameEn": "Baiturrahman Grand Mosque Semarang",
-    "year": 1974,
-    "yearPrecision": "year",
-    "yearLabel": "1974",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.98875,
-      "lng": 110.42201
-    },
-    "province": "Jawa Tengah",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12497284",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Baiturrahman_Semarang",
-    "summary": "Masjid Raya Baiturrahman Semarang merupakan sebuah masjid yang terletak di Semarang, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q7396100",
     "name": "Masjid Raya Sabilal Muhtadin",
     "nameEn": "Sabilal Muhtadin Grand Mosque",
@@ -4946,28 +3538,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q7396100",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Raya_Sabilal_Muhtadin",
     "summary": "Masjid Raya Sabilal Muhtadin adalah sebuah masjid bersejarah yang berada di Jalan Jenderal Sudirman No. 1, Kelurahan Antasan Besar, Kecamatan Banjarmasin Tengah, Kota Banjarmasin, Provinsi Kalimantan Selatan, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q7260864",
-    "name": "Museum Arkeologi Purbakala",
-    "nameEn": "Purbakala Archaeological Museum",
-    "year": 1974,
-    "yearPrecision": "year",
-    "yearLabel": "1974",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.51943,
-      "lng": 115.29312
-    },
-    "province": "Bali",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q7260864",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Gedong_Arca",
-    "summary": "Museum Gedong Arca berawal dari gagasan Profesor Soejono dan Soekarto Atmojo, mantan Kepala Dinas Purbakala Bali, untuk memperkenalkan benda cagar budaya (BCB) yang telah dikumpulkan sejak berdirinya Jawatan Purbakala pada tahun 1950.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -5012,28 +3582,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q3171723",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Sri_Baduga",
     "summary": "Museum Sri Baduga merupakan sebuah museum yang terletak di Kota Bandung, Jawa Barat.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65204835",
-    "name": "Museum Yadnya",
-    "nameEn": null,
-    "year": 1974,
-    "yearPrecision": "year",
-    "yearLabel": "1974",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.54315,
-      "lng": 115.17124
-    },
-    "province": "Bali",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65204835",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Yadnya",
-    "summary": "Museum Yadnya adalah salah satu museum yang terletak di Kabupaten Badung.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -5104,28 +3652,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q127853503",
-    "name": "Masjid Jami' Al Baitul Amien",
-    "nameEn": "Al-Baitul Amien Mosque",
-    "year": 1976,
-    "yearPrecision": "year",
-    "yearLabel": "1976",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.16833,
-      "lng": 113.70056
-    },
-    "province": "Jawa Timur",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q127853503",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Jami%27_Al_Baitul_Amien",
-    "summary": "Masjid Jami' Al Baitul Amien (baru) adalah sebuah masjid yang berada di sisi utara seberang Masjid Jami' Al Baitul Amien Lama (kini menjadi sekolah dasar yang dikelola Yayasan Al Baitul Amien), Kabupaten Jember, Jawa Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q924394",
     "name": "Museum Seni Neka",
     "nameEn": "Neka Art Museum",
@@ -5144,28 +3670,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q924394",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Seni_Neka",
     "summary": "Museum Seni Neka atau Neka Art Museum adalah sebuah museum seni lukis dan keris yang berlokasi di Ubud, provinsi Bali, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q2800358",
-    "name": "Museum Tekstil",
-    "nameEn": "Textile Museum",
-    "year": 1976,
-    "yearPrecision": "year",
-    "yearLabel": "1976",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.18859,
-      "lng": 106.80962
-    },
-    "province": "DKI Jakarta",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Musetextil.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2800358",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Tekstil_(Jakarta)",
-    "summary": "Museum Tekstil merupakan museum yang diresmikan pada tanggal 28 Juni 1976 oleh Ibu Tien Suharto.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -5214,28 +3718,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q4264481",
-    "name": "Museum Taman Prasasti",
-    "nameEn": "Taman Prasasti Museum",
-    "year": 1977,
-    "yearPrecision": "year",
-    "yearLabel": "1977",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.17219,
-      "lng": 106.81897
-    },
-    "province": "DKI Jakarta",
-    "category": "prasasti",
-    "heritage": false,
-    "image": "Tamanprasasti.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q4264481",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Taman_Prasasti",
-    "summary": "Museum Taman Prasasti atau Museum Prasasti adalah sebuah museum yang terletak di Jakarta, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q475379",
     "name": "Masjid Istiqlal",
     "nameEn": "Istiqlal Mosque",
@@ -5254,28 +3736,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q475379",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Istiqlal,_Jakarta",
     "summary": "Masjid Istiqlal adalah sebuah masjid nasional yang berada di Jakarta Pusat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97241056",
-    "name": "Museum Artha Suaka",
-    "nameEn": "Artha Suaka Museum",
-    "year": 1978,
-    "yearPrecision": "year",
-    "yearLabel": "1978",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.29639,
-      "lng": 106.79466
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97241056",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Artha_Suaka",
-    "summary": "Museum Artha Suaka adalah museum yang didirikan untuk memperlihatkan sejarah perkembangan perbankan dan keuangan di Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -5346,28 +3806,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q108940293",
-    "name": "Museum Perjuangan (Kodam VII Wirabuana)",
-    "nameEn": null,
-    "year": 1979,
-    "yearPrecision": "year",
-    "yearLabel": "1979",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 1.46394,
-      "lng": 124.83128
-    },
-    "province": "Sulawesi Utara",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940293",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Perjuangan_(Kodam_XIII/Merdeka)",
-    "summary": "Museum Perjuangan (Kodam VII Wirabuana) di Sulawesi Utara tercatat berdiri sekitar 1979.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q19752254",
     "name": "Museum Timor Timur",
     "nameEn": "East Timor Museum",
@@ -5390,72 +3828,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q16878890",
-    "name": "Museum Bengkulu",
-    "nameEn": "Bengkulu Museum",
-    "year": 1980,
-    "yearPrecision": "year",
-    "yearLabel": "1980",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.81567,
-      "lng": 102.28759
-    },
-    "province": "Bengkulu",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q16878890",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Bengkulu",
-    "summary": "Museum Bengkulu atau Museum Negeri Bengkulu merupakan tempat penyimpanan koleksi benda-benda bersejarah dan adat budaya masing-masing suku yang terdapat di Bengkulu.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97241069",
-    "name": "Museum Monumen Perjuangan Rakyat Sumatera Bagian Selatan",
-    "nameEn": "Perjuangan Rakyat Sumatera Bagian Selatan Monument Museum",
-    "year": 1980,
-    "yearPrecision": "year",
-    "yearLabel": "1980",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.98983,
-      "lng": 104.76072
-    },
-    "province": "Sumatera Selatan",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97241069",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Monumen_Perjuangan_Rakyat",
-    "summary": "Museum Monumen Perjuangan Rakyat atau bisa juga disebut dengan Museum Monpera adalah museum yang terletak di pusat Kota Palembang, Provinsi Sumatera Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940379",
-    "name": "Museum Nekara",
-    "nameEn": "Nekara Museum",
-    "year": 1980,
-    "yearPrecision": "year",
-    "yearLabel": "1980",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.14781,
-      "lng": 120.45213
-    },
-    "province": "Sulawesi Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940379",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Tanadoang",
-    "summary": "Museum Tanadoang atau Museum Nekara adalah museum khusus yang memberikan informasi tentang kebudayaan masyarakat di Pulau Selayar pada masa lalu.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q97307644",
     "name": "Museum Memorial Kedaton Sultan Ternate",
     "nameEn": "Kedaton Sultan Ternate Memorial Museum",
@@ -5474,72 +3846,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q97307644",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Memorial_Kedaton_Sultan_Ternate",
     "summary": "Museum Memorial Kedaton Sultan Ternate merupakan museum yang dibangun oleh Sultan Muhammad Ali pada 24 November 1813.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q15961360",
-    "name": "Museum Negeri Nusa Tenggara Barat",
-    "nameEn": "West Nusa Tenggara State Museum",
-    "year": 1981,
-    "yearPrecision": "year",
-    "yearLabel": "1981",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.58487,
-      "lng": 116.086
-    },
-    "province": "Nusa Tenggara Barat",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q15961360",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Negeri_Nusa_Tenggara_Barat",
-    "summary": "Museum Negeri Nusa Tenggara Barat atau Museum NTB adalah museum yang terletak di Mataram, Lombok, Indonesia dan merupakan museum negeri provinsi Nusa Tenggara Barat.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q86573648",
-    "name": "Museum Siginjei Jambi",
-    "nameEn": "Siginjei Jambi Museum",
-    "year": 1981,
-    "yearPrecision": "year",
-    "yearLabel": "1981",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -1.60766,
-      "lng": 103.5904
-    },
-    "province": "Jambi",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q86573648",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Siginjei_Jambi",
-    "summary": "Museum Siginjei Jambi merupakan museum yang menyimpan berbagai koleksi benda-benda bersejarah, benda seni tradisi serta sejumlah instalasi edukasi pewarisan budaya lainya.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65203960",
-    "name": "Museum Negeri Provinsi Papua",
-    "nameEn": "Papua State Museum",
-    "year": 1982,
-    "yearPrecision": "year",
-    "yearLabel": "1982",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.595,
-      "lng": 140.63087
-    },
-    "province": "Papua",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65203960",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Negeri_Provinsi_Papua",
-    "summary": "Museum Negeri Provinsi Papua adalah sebuah museum negeri provinsi yang terletak di Kelurahan Waena, Distrik Heram, Kota Jayapura.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -5632,28 +3938,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q48728288",
-    "name": "Museum Balaputra Dewa",
-    "nameEn": "Balaputradeva Museum",
-    "year": 1984,
-    "yearPrecision": "year",
-    "yearLabel": "1984",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.95096,
-      "lng": 104.73069
-    },
-    "province": "Sumatera Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Rumah Limas of IDR 10000 banknote.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q48728288",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Balaputra_Dewa",
-    "summary": "Museum Balaputra Dewa adalah sebuah museum etnografi di Kota Palembang, Sumatera Selatan, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q16726213",
     "name": "Museum Kebangkitan Nasional",
     "nameEn": "Museum of National Awakening",
@@ -5672,28 +3956,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q16726213",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kebangkitan_Nasional",
     "summary": "Museum Kebangkitan Nasional adalah sebuah gedung yang dibangun sebagai monumen tempat lahir dan berkembangnya kesadaran nasional dan juga ditemukannya organisasi pergerakan modern pertama kali dengan nama Boedi Oetomo.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65203956",
-    "name": "Museum Mandar",
-    "nameEn": "Mandar Museum",
-    "year": 1984,
-    "yearPrecision": "year",
-    "yearLabel": "1984",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.54407,
-      "lng": 118.96332
-    },
-    "province": "Sulawesi Barat",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65203956",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Mandar",
-    "summary": "Museum Mandar adalah museum yang terletak di Kabupaten Majene, Sulawesi Barat, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -5764,28 +4026,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q13095249",
-    "name": "Museum Kretek",
-    "nameEn": "Kretek Museum",
-    "year": 1986,
-    "yearPrecision": "year",
-    "yearLabel": "1986",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.82655,
-      "lng": 110.83865
-    },
-    "province": "Jawa Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum kretek - panoramio.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q13095249",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kretek",
-    "summary": "Museum Kretek adalah sebuah museum yang terletak di Kudus, Jawa Tengah, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q25456251",
     "name": "SMK Negeri 12 Bandung",
     "nameEn": null,
@@ -5830,50 +4070,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q141568194",
-    "name": "Masjid Hajjah Nuriyah",
-    "nameEn": "Hajjah Nuriyah Mosque",
-    "year": 1987,
-    "yearPrecision": "year",
-    "yearLabel": "1987",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.44539,
-      "lng": 114.80812
-    },
-    "province": "Kalimantan Selatan",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q141568194",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Hajjah_Nuriyah_Banjarbaru",
-    "summary": "Masjid Hajjah Nuriyah merupakan masjid yang berada di Banjarbaru, tepatnya di Jalan A. Yani KM 32, Kelurahan Loktabat Utara, Kecamatan Banjarbaru Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q109405160",
-    "name": "Museum Graha Widya Patra",
-    "nameEn": null,
-    "year": 1987,
-    "yearPrecision": "year",
-    "yearLabel": "1987",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.30199,
-      "lng": 106.90572
-    },
-    "province": "DKI Jakarta",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Louisiana State Oil and Gas Museum, Oil City, LA IMG 5210.JPG",
-    "wikidata": "https://www.wikidata.org/wiki/Q109405160",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Minyak_dan_Gas_Bumi",
-    "summary": "Museum Minyak, dan Gas Bumi “Graha Widya Patra” (Gawitra) terletak di bagian timur Taman Mini Indonesia Indah berdekatan dengan Taman Burung, dan Museum Listrik dan Energi Baru.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q108940691",
     "name": "Museum Samparaja",
     "nameEn": "Samparaja Museum",
@@ -5896,28 +4092,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q97241097",
-    "name": "Museum Tosan Aji",
-    "nameEn": "Tosan Aji Museum",
-    "year": 1987,
-    "yearPrecision": "year",
-    "yearLabel": "1987",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.71086,
-      "lng": 110.01
-    },
-    "province": "Jawa Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Inbound5362715310648609663.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q97241097",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Tosan_Aji",
-    "summary": "Museum Tosan Aji adalah museum yang didirikan atas prakarsa Menteri Dalam Negeri Soepardjo Rustam dan diresmikan pada 13 April 1987 oleh Gubernur Jawa Tengah, Ismail.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q4688864",
     "name": "Museum Affandi",
     "nameEn": "Affandi Museum",
@@ -5936,50 +4110,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q4688864",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Affandi",
     "summary": "Museum Affandi merupakan salah satu museum seni di Daerah Istimewa Yogyakarta, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q20426941",
-    "name": "Museum Lampung",
-    "nameEn": null,
-    "year": 1988,
-    "yearPrecision": "year",
-    "yearLabel": "1988",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -5.37223,
-      "lng": 105.24092
-    },
-    "province": "Lampung",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q20426941",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Lampung",
-    "summary": "Museum Tanah Lampung atau Museum Lampung atau Museum Negeri Provinsi Lampung adalah sebuah museum yang terletak di Kota Bandar Lampung, provinsi Lampung, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940291",
-    "name": "Museum Subkoss Garuda Sriwijaya",
-    "nameEn": null,
-    "year": 1988,
-    "yearPrecision": "year",
-    "yearLabel": "1988",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.2957,
-      "lng": 102.86055
-    },
-    "province": "Sumatera Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Monumen Perjuangan Subkoss Garuda Sriwijaya.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q108940291",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Subkoss_Garuda_Sriwijaya",
-    "summary": "Museum Subkoss Garuda Sriwijaya merupakan museum khusus yang didirikan sebagai pusat informasi mengenai sejarah Kota Lubuk Linggau pada masa revolusi fisik 1945–1949.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6046,28 +4176,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q3606131",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Waja_Sampai_Kaputing",
     "summary": "Museum Waja Sampai Kaputing atau Museum Wasaka adalah sebuah museum perjuangan rakyat Kalimantan Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940789",
-    "name": "Museum Badau",
-    "nameEn": null,
-    "year": 1989,
-    "yearPrecision": "year",
-    "yearLabel": "1989",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.81712,
-      "lng": 107.78293
-    },
-    "province": "Bangka Belitung",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940789",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Badau",
-    "summary": "Museum Badau merupakan museum khusus yang menyimpan dan memamerkan koleksi peninggalan dari Kerajaan Badau.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6160,28 +4268,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q2469088",
-    "name": "Museum Rekor Dunia Indonesia",
-    "nameEn": "Indonesian World Records Museum",
-    "year": 1990,
-    "yearPrecision": "year",
-    "yearLabel": "1990",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.06917,
-      "lng": 110.41111
-    },
-    "province": "Jawa Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum muri 021.png",
-    "wikidata": "https://www.wikidata.org/wiki/Q2469088",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Rekor_Indonesia",
-    "summary": "Museum Rekor Indonesia atau MURI adalah sebuah museum yang terletak di Semarang, Jawa Tengah, Indonesia yang didirikan pada 27 Januari 1990 oleh Jaya Suprana.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499678",
     "name": "Museum Wayang Kekayon",
     "nameEn": "Wayang Kekayon Museum",
@@ -6226,50 +4312,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q66023233",
-    "name": "Honje Nature Reserve",
-    "nameEn": null,
-    "year": 1991,
-    "yearPrecision": "year",
-    "yearLabel": "1991",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -6.7167,
-      "lng": 105.5797
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66023233",
-    "wikipedia": null,
-    "summary": "Honje Nature Reserve tercatat ditetapkan pada 1991.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q66023234",
-    "name": "Krakatau Nature Reserve",
-    "nameEn": null,
-    "year": 1991,
-    "yearPrecision": "year",
-    "yearLabel": "1991",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -6.102,
-      "lng": 105.423
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66023234",
-    "wikipedia": null,
-    "summary": "Krakatau Nature Reserve tercatat ditetapkan pada 1991.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q56705979",
     "name": "Masjid Lautze",
     "nameEn": "Lautze Mosque",
@@ -6288,28 +4330,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q56705979",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Lautze",
     "summary": "Masjid Lautze adalah sebuah masjid di Kelurahan Karang Anyar, Kecamatan Sawah Besar, Jakarta Pusat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12499634",
-    "name": "Museum Daerah Nusa Tenggara Timur",
-    "nameEn": "East Nusa Tenggara Regional Museum",
-    "year": 1991,
-    "yearPrecision": "year",
-    "yearLabel": "1991",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -10.15862,
-      "lng": 123.61946
-    },
-    "province": "Nusa Tenggara Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12499634",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Daerah_Nusa_Tenggara_Timur",
-    "summary": "Museum Daerah Nusa Tenggara Timur adalah sebuah museum yang terletak di Kota Kupang, Nusa Tenggara Timur.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6358,28 +4378,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q12499655",
-    "name": "Museum Negeri Provinsi Sulawesi Tenggara",
-    "nameEn": "State Museum of Southeast Sulawesi Province",
-    "year": 1991,
-    "yearPrecision": "year",
-    "yearLabel": "1991",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.97698,
-      "lng": 122.51774
-    },
-    "province": "Sulawesi Tenggara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12499655",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Negeri_Provinsi_Sulawesi_Tenggara",
-    "summary": "Museum Negeri Provinsi Sulawesi Tenggara adalah sebuah museum yang terletak di Jl. Abunawas No. 191, Kelurahan Bende, Kecamatan Kadia, Kota Kendari, Sulawesi Tenggara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q6940682",
     "name": "Museum Sang Nila Utama",
     "nameEn": null,
@@ -6420,50 +4418,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499674",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Transportasi",
     "summary": "Museum Transportasi adalah museum khusus yang terletak di dalam kompleks Taman Mini Indonesia Indah (TMII).",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q66023232",
-    "name": "Ujung Kulon peninsula",
-    "nameEn": null,
-    "year": 1991,
-    "yearPrecision": "year",
-    "yearLabel": "1991",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -6.7847,
-      "lng": 105.375
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66023232",
-    "wikipedia": null,
-    "summary": "Ujung Kulon peninsula tercatat ditetapkan pada 1991.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q27863135",
-    "name": "Gereja Psalm 21",
-    "nameEn": "Psalm 21 Church",
-    "year": 1992,
-    "yearPrecision": "year",
-    "yearLabel": "1992",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.04507,
-      "lng": 109.35022
-    },
-    "province": "Kalimantan Barat",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q27863135",
-    "wikipedia": "https://id.wikipedia.org/wiki/Psalm_21_Church",
-    "summary": "Gereja Sungai Yordan Jemaat Mazmur 21 Pontianak atau biasa lebih sering dikenal dengan Jemaat Mazmur 21 adalah sebuah Gereja Kristen Karismatik Pantekosta yang sedang berkembang di Pontianak, Kalimantan Barat, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6534,72 +4488,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q19746444",
-    "name": "Museum Anjuk Ladang",
-    "nameEn": "Anjuk Ladang Museum",
-    "year": 1993,
-    "yearPrecision": "year",
-    "yearLabel": "1993",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.59319,
-      "lng": 111.89387
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q19746444",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Anjuk_Ladang",
-    "summary": "Museum Anjuk Ladang terletak di Kabupaten Nganjuk, tepatnya sebelah timur Terminal Bus Nganjuk, di dalamnya tersimpan benda dan cagar budaya pada zaman Hindu, Doho, dan Majapahit yang terdapat di daerah Kabupaten Nganjuk.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97241081",
-    "name": "Museum Perjuangan Rakyat Jambi",
-    "nameEn": "Perjuangan Rakyat Jambi Museum",
-    "year": 1993,
-    "yearPrecision": "year",
-    "yearLabel": "1993",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -1.59632,
-      "lng": 103.60688
-    },
-    "province": "Jambi",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": "Museum Perjuangan Rakyat Jambi.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q97241081",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Perjuangan_Rakyat_Jambi",
-    "summary": "Museum Perjuangan Rakyat Jambi merupakan salah satu museum di Indonesia yang terletak di Kota Jambi, Provinsi Jambi.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q109434542",
-    "name": "Museum Sepeda Pramuka Keliling Dunia",
-    "nameEn": "Scout Bike Museum Around the World",
-    "year": 1993,
-    "yearPrecision": "year",
-    "yearLabel": "1993",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.15286,
-      "lng": 106.16038
-    },
-    "province": "Banten",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q109434542",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Sepeda_Pramuka_Keliling_Dunia",
-    "summary": "Museum Sepeda Pramuka Keliling Dunia merupakan museum khusus yang memamerkan berbagai peralatan untuk berkeliling dunia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q108940636",
     "name": "Museum Mandala Pembebasan Irian Barat",
     "nameEn": null,
@@ -6618,28 +4506,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q108940636",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Monumen_Mandala_Pembebasan_Irian_Barat",
     "summary": "Museum Monumen Mandala Pembebasan Irian Barat adalah sebuah museum yang terletak di Jalan Jenderal Sudirman Nomor 2, Kelurahan Baru, Kecamatan Ujung Pandang, Kota Makassar, Provinsi Sulawesi Selatan, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108945830",
-    "name": "Museum Manusia Purba Gilimanuk",
-    "nameEn": "Gilimanuk Museum of Ancient Man",
-    "year": 1994,
-    "yearPrecision": "year",
-    "yearLabel": "1994",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.16745,
-      "lng": 114.44061
-    },
-    "province": "Bali",
-    "category": "prasejarah",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108945830",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Manusia_Prasejarah_Gilimanuk",
-    "summary": "Museum Manusia Prasejarah Gilimanuk adalah sebuah museum yang berada di lingkungan Asri, Kelurahan Gilimanuk, Kecamatan Melaya, Kabupaten Jembrana, Provinsi Bali, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6666,50 +4532,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q6940689",
-    "name": "Museum dan Galeri Seni Rudana",
-    "nameEn": "Museum Rudana",
-    "year": 1995,
-    "yearPrecision": "year",
-    "yearLabel": "1995",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.52964,
-      "lng": 115.27128
-    },
-    "province": "Bali",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Rudana in Ubud, Bali, Indonesia.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q6940689",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_dan_Galeri_Seni_Rudana",
-    "summary": "Museum Rudana adalah sebuah museum seni yang berada di Ubud, Gianyar, Bali dan digunakan untuk memamerkan dan mempromosikan karya seni berupa lukisan dan patung karya seniman Bali.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16798568",
-    "name": "Museum Pembela Tanah Air",
-    "nameEn": "Pembela Tanah Air Museum",
-    "year": 1995,
-    "yearPrecision": "year",
-    "yearLabel": "1995",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.58281,
-      "lng": 106.79635
-    },
-    "province": "Jawa Barat",
-    "category": "lainnya",
-    "heritage": true,
-    "image": "PETA Museum entrance gate from the side of the road.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q16798568",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Pembela_Tanah_Air",
-    "summary": "Museum Pembela Tanah Air merupakan museum yang didirikan untuk memberikan penghargaan kepada mantan tentara PETA atas kontribusinya dalam pendirian bangsa dan negara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499662",
     "name": "Museum Pusaka Nias",
     "nameEn": null,
@@ -6728,28 +4550,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499662",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Pusaka_Nias",
     "summary": "Museum Pusaka Nias adalah sebuah museum di Jl. Yos Sudarso No. 134-A. Saombö, Gunungsitoli, Sumatera Utara yang didirikan untuk melestarikan budaya Nias.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q105581047",
-    "name": "Gereja Santo Yakobus, Surabaya",
-    "nameEn": null,
-    "year": 1996,
-    "yearPrecision": "year",
-    "yearLabel": "1996",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.29328,
-      "lng": 112.65469
-    },
-    "province": "Jawa Timur",
-    "category": "kolonial",
-    "heritage": false,
-    "image": "Gereja St. Yakobus Surabaya..jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q105581047",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gereja_Santo_Yakobus,_Surabaya",
-    "summary": "Gereja Santo Yakobus adalah sebuah gereja paroki Katolik yang berlokasi di Surabaya, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6776,28 +4576,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q108940316",
-    "name": "Museum Rakyat Hulu Sungai Selatan",
-    "nameEn": "Hulu Sungai Selatan Folk Museum",
-    "year": 1996,
-    "yearPrecision": "year",
-    "yearLabel": "1996",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.79794,
-      "lng": 115.2612
-    },
-    "province": "Kalimantan Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940316",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Rakyat_Hulu_Sungai_Selatan",
-    "summary": "Museum Rakyat Hulu Sungai Selatan adalah museum yang berlokasi di Jalan Jenderal Sudirman, Kecamatan Sungai Raya, Kabupaten Hulu Sungai Selatan, Kalimantan Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q398622",
     "name": "Museum Seni Agung Rai",
     "nameEn": "Agung Rai Museum of Art",
@@ -6816,72 +4594,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q398622",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Seni_Agung_Rai",
     "summary": "Museum Seni Agung Rai atau Agung Rai Museum of Art (ARMA) merupakan salah satu museum seni rupa di Bali yang menyimpan berbagai koleksi lukisan yang berasal dari pelukis-pelukis ternama baik dari dalam negeri maupun mancanegara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108950505",
-    "name": "Museum BPK RI",
-    "nameEn": null,
-    "year": 1997,
-    "yearPrecision": "year",
-    "yearLabel": "1997",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.47429,
-      "lng": 110.21413
-    },
-    "province": "Jawa Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Badan Pemeriksa Keuangan RI.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q108950505",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Badan_Pemeriksa_Keuangan_Republik_Indonesia",
-    "summary": "Museum Badan Pemeriksa Keuangan Republik Indonesia atau Museum BPK RI adalah sebuah museum yang terletak di Jalan Diponegoro Nomor 1, Kota Magelang, Jawa Tengah.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q65203996",
-    "name": "Museum Sultan Syarif Kasim",
-    "nameEn": "Sultan Syarif Kasim Museum",
-    "year": 1997,
-    "yearPrecision": "year",
-    "yearLabel": "1997",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 1.47667,
-      "lng": 102.10325
-    },
-    "province": "Riau",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65203996",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Sultan_Syarif_Kasim",
-    "summary": "Museum Sultan Syarif Kasim merupakan salah satu museum Indonesia yang terletak di Kabupaten Bengkalis, Provinsi Riau.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q109430877",
-    "name": "Museum Timah Indonesia – Pangkalpinang",
-    "nameEn": null,
-    "year": 1997,
-    "yearPrecision": "year",
-    "yearLabel": "1997",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.11832,
-      "lng": 106.10488
-    },
-    "province": "Bangka Belitung",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q109430877",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Timah_Indonesia_%E2%80%93_Pangkalpinang",
-    "summary": "Museum Timah Indonesia – Pangkalpinang adalah museum khusus yang menjadi pusat informasi mengenai sejarah pertambangan timah di Bangka Belitung.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -6926,50 +4638,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q4924960",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Blanco_Renaissance",
     "summary": "Museum Blanco Renaissance adalah sebuah museum yang berlokasi di Ubud, provinsi Bali, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940690",
-    "name": "Museum Daerah Kabupaten Sumbawa",
-    "nameEn": "Sumbawa Regency Museum",
-    "year": 1998,
-    "yearPrecision": "year",
-    "yearLabel": "1998",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.49872,
-      "lng": 117.42387
-    },
-    "province": "Nusa Tenggara Barat",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940690",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Daerah_Kabupaten_Sumbawa",
-    "summary": "Museum Daerah Kabupaten Sumbawa adalah museum umum yang mengoleksi peninggalan Kerajaan Sumbawa.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12499641",
-    "name": "Museum Kayu Tuah Himba",
-    "nameEn": "Tuah Himba Wood Museum",
-    "year": 1998,
-    "yearPrecision": "year",
-    "yearLabel": "1998",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.40569,
-      "lng": 116.97131
-    },
-    "province": "Kalimantan Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Kayu Tuah Himba.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q12499641",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kayu_Tuah_Himba",
-    "summary": "Museum Kayu Tuah Himba adalah museum yang terletak di Kawasan Waduk Panji Sukarame, Kutai Kartanegara, Kalimantan Timur.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -7084,28 +4752,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q6940679",
-    "name": "Museum Reksa Artha",
-    "nameEn": "Reksa Artha Museum",
-    "year": 1999,
-    "yearPrecision": "year",
-    "yearLabel": "1999",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.29648,
-      "lng": 106.79441
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q6940679",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Reksa_Artha",
-    "summary": "Museum Reksa Artha adalah sebuah museum sejarah yang terletak di Kota Jakarta Selatan, Provinsi Daerah Khusus Ibukota Jakarta, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499675",
     "name": "Museum Tembi",
     "nameEn": "Tembi Museum",
@@ -7190,50 +4836,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499633",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Batik_Danar_Hadi",
     "summary": "House of Danar Hadi adalah sebuah kompleks wisata heritage terpadu tentang batik yang terletak di kota Solo di Jawa Tengah.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q4848938",
-    "name": "Monumen Bajra Sandhi",
-    "nameEn": "Bajra Sandhi Monument",
-    "year": 2001,
-    "yearPrecision": "year",
-    "yearLabel": "2001",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.67167,
-      "lng": 115.23389
-    },
-    "province": "Bali",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Monumen-Bajra-Sandhi.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q4848938",
-    "wikipedia": "https://id.wikipedia.org/wiki/Monumen_Bajra_Sandhi",
-    "summary": "Monumen Bajra Sandhi atau Monumen Perjuangan Rakyat Bali merupakan monumen perjuangan rakyat Bali yang terletak di Kelurahan Panjer, Kota Denpasar, Bali.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q3517543",
-    "name": "Candi Bojongmenje",
-    "nameEn": "Bojongmenje",
-    "year": 2002,
-    "yearPrecision": "year",
-    "yearLabel": "2002",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.96608,
-      "lng": 107.802
-    },
-    "province": "Jawa Barat",
-    "category": "candi",
-    "heritage": false,
-    "image": "Bojongmenje 1.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q3517543",
-    "wikipedia": "https://id.wikipedia.org/wiki/Candi_Bojongmenje",
-    "summary": "Candi Bojongmenje atau yang lebih dikenal dengan Situs Rancaekek, merupakan komplek purbakala yang diduga merupakan peninggalan masa pra-Islam di Jawa Barat yang terletak di Kampung Bojongmenje, Desa Cangkuang, Kecamatan Rancaekek, Bandung, Jawa Barat.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -7326,28 +4928,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q108945742",
-    "name": "Museum 1000 Moko",
-    "nameEn": null,
-    "year": 2003,
-    "yearPrecision": "year",
-    "yearLabel": "2003",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.21634,
-      "lng": 124.52605
-    },
-    "province": "Nusa Tenggara Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108945742",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Seribu_Moko",
-    "summary": "Museum Seribu Moko adalah museum yang terletak di Jln.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q72282879",
     "name": "Museum Deli Serdang",
     "nameEn": null,
@@ -7414,28 +4994,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q12518870",
-    "name": "Taman Wisata Iman Sitinjo, Dairi",
-    "nameEn": "Faith Tourism Park, Sitinjo, Dairi",
-    "year": 2003,
-    "yearPrecision": "year",
-    "yearLabel": "2003",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 2.72888,
-      "lng": 98.38309
-    },
-    "province": "Sumatera Utara",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12518870",
-    "wikipedia": "https://id.wikipedia.org/wiki/Taman_Wisata_Iman_Dairi",
-    "summary": "Taman Wisata Iman Dairi adalah sebuah kawasan wisata rohani di Sitinjo, Kabupaten Dairi, Sumatera Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q106281474",
     "name": "Bangunan Rumah Bekas Controlleur",
     "nameEn": null,
@@ -7480,28 +5038,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q18193219",
-    "name": "Museum Nasional Ketransmigrasian",
-    "nameEn": "National Museum of Transmigration",
-    "year": 2004,
-    "yearPrecision": "year",
-    "yearLabel": "2004",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -5.37763,
-      "lng": 105.10492
-    },
-    "province": "Lampung",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q18193219",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Nasional_Ketransmigrasian",
-    "summary": "Museum Nasional Ketransmigrasian adalah salah satu museum nasional yang mendokumentasikan catatan sejarah tentang keberhasilan proses transmigrasi di Indonesia yang terletak di Provinsi Lampung.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q20426944",
     "name": "Museum Pleret",
     "nameEn": "Pleret Museum",
@@ -7520,28 +5056,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q20426944",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Pleret",
     "summary": "Museum Pleret adalah salah satu museum yang berada di Jl.Raya Pleret, Kedaton, Kecamatan Pleret Kabupaten Bantul.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108899680",
-    "name": "Museum Tenun Ikat",
-    "nameEn": null,
-    "year": 2004,
-    "yearPrecision": "year",
-    "yearLabel": "2004",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.84245,
-      "lng": 121.64401
-    },
-    "province": "Nusa Tenggara Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108899680",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Tenun_Ikat",
-    "summary": "Museum Tenun Ikat merupakan salah satu museum yang terletak di Jalan Soekarno, Ende, Nusa Tenggara Timur.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -7565,28 +5079,6 @@
     "wikipedia": null,
     "summary": "Rumah Landraad Siak di Riau tercatat ditetapkan pada 2004.",
     "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97374388",
-    "name": "Museum Negeri Gayo",
-    "nameEn": "Gayo Museum",
-    "year": 2005,
-    "yearPrecision": "year",
-    "yearLabel": "2005",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 4.62745,
-      "lng": 96.84797
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97374388",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Negeri_Gayo",
-    "summary": "Museum Negeri Gayo merupakan museum yang didirikan pada tahun 2005 di Jalan Buntul-buntul, Kabupaten Aceh Tengah dan dikelola oleh Pemerintah Kabupaten Aceh Tengah.",
-    "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
   {
@@ -7678,50 +5170,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q97307641",
-    "name": "Museum Dr. A. K. Gani",
-    "nameEn": "Dr. A. K. Gani Museum",
-    "year": 2006,
-    "yearPrecision": "year",
-    "yearLabel": "2006",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.92958,
-      "lng": 104.76989
-    },
-    "province": "Sumatera Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97307641",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_dr._A.K._Gani",
-    "summary": "Museum dr. A.K. Gani adalah sebuah museum yang didirikan pada tahun 1951 untuk mengumpulkan, memamerkan, dan melestarikan benda-benda bersejarah yang berkaitan dengan kehidupan dr. A.K. Gani.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16766372",
-    "name": "Museum Nasional Jogja",
-    "nameEn": "Jogja National Museum",
-    "year": 2006,
-    "yearPrecision": "year",
-    "yearLabel": "2006",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.80016,
-      "lng": 110.35343
-    },
-    "province": "DI Yogyakarta",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "ARTJOG di Jogja National Museum.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q16766372",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Nasional_Jogja",
-    "summary": "Museum Nasional Jogja, adalah museum dan galeri seni kontemporer yang berdiri di bawah naungan Yayasan Yogyakarta Seni Nusantara (YSSN).",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q6940675",
     "name": "Museum Pasifika",
     "nameEn": null,
@@ -7785,50 +5233,6 @@
     "wikipedia": null,
     "summary": "Masjid At-Taubah tercatat berdiri sekitar 2007.",
     "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q54548837",
-    "name": "Museum Dr. H.C. Oemboe Hina Kapita",
-    "nameEn": "Dr. H.C. Oemboe Hina Kapita Museum",
-    "year": 2007,
-    "yearPrecision": "year",
-    "yearLabel": "2007",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -9.65139,
-      "lng": 120.2622
-    },
-    "province": "Nusa Tenggara Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q54548837",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Daerah_Dr._(H.C)_Oemboe_Hina_Kapita",
-    "summary": "Museum Daerah Dr. (H.C) Oemboe Hina Kapita adalah sebuah museum yang terletak di Jl. L. D. Dapawole, kota Waingapu, Sumba Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q95376573",
-    "name": "Museum Geopark Batur",
-    "nameEn": "Batur Geopark Museum",
-    "year": 2007,
-    "yearPrecision": "year",
-    "yearLabel": "2007",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.28348,
-      "lng": 115.36506
-    },
-    "province": "Bali",
-    "category": "lanskap",
-    "heritage": false,
-    "image": "Museum Geopark Batur 01.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q95376573",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Geopark_Batur",
-    "summary": "Museum Geopark Batur adalah museum yang menyajikan informasi taman bumi nasional dan mancanegara.",
-    "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
   {
@@ -7942,28 +5346,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q4022382",
-    "name": "Masjid Al-Ittihad Jatibarang",
-    "nameEn": "Al-Ittihad Mosque Jatibarang",
-    "year": 2008,
-    "yearPrecision": "year",
-    "yearLabel": "2008",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.96444,
-      "lng": 109.05444
-    },
-    "province": "Jawa Tengah",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q4022382",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Al-Ittihad_Jatibarang",
-    "summary": "Masjid Al-Ittihad adalah salah satu nama masjid yang berada di desa Jatibarang Lor, kecamatan Jatibarang, kabupaten Brebes.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499671",
     "name": "Museum Batak, Balige",
     "nameEn": "T.B. Silalahi Museum Center",
@@ -7982,28 +5364,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499671",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Batak,_Balige",
     "summary": "Museum Batak adalah museum budaya yang bertempat di Kompleks T. B. Silalahi Center di Jl. Pagar Batu No. 88, Desa Silalahi, Kecamatan Balige, Kabupaten Toba, Provinsi Sumatera Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q61356663",
-    "name": "Museum Gua Harimau",
-    "nameEn": null,
-    "year": 2008,
-    "yearPrecision": "year",
-    "yearLabel": "2008",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -4.06927,
-      "lng": 103.93148
-    },
-    "province": "Sumatera Selatan",
-    "category": "prasejarah",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q61356663",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Gua_Harimau",
-    "summary": "Museum Gua Harimau adalah sebuah museum yang terletak di kawasan objek wisata Gua Putri di Desa Padang Bindu, Kecamatan Semidang Aji, Kabupaten Ogan Komering Ulu.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -8030,116 +5390,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q19748034",
-    "name": "Museum Situs Kotta Cinna",
-    "nameEn": "Situs Kota China Museum",
-    "year": 2008,
-    "yearPrecision": "year",
-    "yearLabel": "2008",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.72324,
-      "lng": 98.65675
-    },
-    "province": "Sumatera Utara",
-    "category": "candi",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q19748034",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Situs_Kota_China",
-    "summary": "Museum Situs Kota China adalah sebuah situs arkeologi yang terletak di tepi danau Siombak, Kelurahan Paya Pasir, Kecamatan Medan Marelan, Kota Medan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q86586415",
-    "name": "Museum Sri Serindit",
-    "nameEn": "Sri Serindit Museum",
-    "year": 2008,
-    "yearPrecision": "year",
-    "yearLabel": "2008",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.94892,
-      "lng": 108.36916
-    },
-    "province": "Kepulauan Riau",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q86586415",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Sri_Serindit",
-    "summary": "Museum Sri Serindit adalah museum umum yang terletak di Kabupaten Natuna, Kepulauan Riau.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12475433",
-    "name": "Bawomataluo",
-    "nameEn": null,
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": 0.617,
-      "lng": 97.787
-    },
-    "province": "Sumatera Utara",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12475433",
-    "wikipedia": "https://id.wikipedia.org/wiki/Bawomataluo,_Fanayama,_Nias_Selatan",
-    "summary": "Bawömataluo adalah salah satu desa di kecamatan Fanayama, Kabupaten Nias Selatan, provinsi Sumatera Utara, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q2725535",
-    "name": "Kompleks Candi Muaro Jambi",
-    "nameEn": "Muaro Jambi Temple Compounds",
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -1.47694,
-      "lng": 103.63417
-    },
-    "province": "Jambi",
-    "category": "candi",
-    "heritage": true,
-    "image": "Candi Gumpung Muarojambi.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2725535",
-    "wikipedia": "https://id.wikipedia.org/wiki/Kompleks_Candi_Muaro_Jambi",
-    "summary": "Candi Muaro Jambi adalah sebuah kompleks percandian agama Hindu-Buddha terluas di Asia Tenggara, dengan luas 3981 hektar. yang kemungkinan besar merupakan peninggalan Kerajaan Sriwijaya dan Kerajaan Melayu.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q19729523",
-    "name": "Museum Karst Indonesia",
-    "nameEn": "Indonesian Karst Museum",
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.0412,
-      "lng": 110.78318
-    },
-    "province": "Jawa Tengah",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Karst - panoramio (1).jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q19729523",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Karst",
-    "summary": "Museum Karst adalah museum yang berisi koleksi informasi dan contoh batuan kapur (Karst), terletak di Desa Gebangharjo, Kecamatan Pracimantoro, Wonogiri.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q12499668",
     "name": "Museum Satwa",
     "nameEn": null,
@@ -8158,50 +5408,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q12499668",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Satwa",
     "summary": "Museum Satwa adalah sebuah museum yang terletak di Kota Batu, Jawa Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108947704",
-    "name": "Museum Situs Patiayam",
-    "nameEn": "Patiayam Site Museum",
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.79356,
-      "lng": 110.93859
-    },
-    "province": "Jawa Tengah",
-    "category": "candi",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108947704",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Situs_Patiayam",
-    "summary": "Museum Situs Patiayam adalah museum khusus yang memamerkan berbagai peninggalan purbakala yang ditemukan di sekitar Situs Purbakala Patiayam.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q86585018",
-    "name": "Museum Sultan Sulaiman Badrul Alamsyah",
-    "nameEn": null,
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 0.92954,
-      "lng": 104.44398
-    },
-    "province": "Kepulauan Riau",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museumtanjungpinang.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q86585018",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Sultan_Sulaiman_Badrul_Alamsyah",
-    "summary": "Museum Sultan Sulaiman Badrul Alamsyah adalah museum umum yang terletak di Kota Tanjungpinang.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -8228,50 +5434,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q109374466",
-    "name": "Museum Wallacea",
-    "nameEn": null,
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -4.00405,
-      "lng": 122.52131
-    },
-    "province": "Sulawesi Tenggara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q109374466",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Wallacea",
-    "summary": "Museum Wallacea adalah museum khusus yang menyajikan koleksi berupa flora dan fauna yang pernah hidup di wilayah Wallacea yang terletak di Kota Kendari, Sulawesi Tenggara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q66023283",
-    "name": "Prehistoric Cave Sites in Maros-Pangkep",
-    "nameEn": null,
-    "year": 2009,
-    "yearPrecision": "year",
-    "yearLabel": "2009",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -4.91264,
-      "lng": 119.74583
-    },
-    "province": "",
-    "category": "candi",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66023283",
-    "wikipedia": null,
-    "summary": "Prehistoric Cave Sites in Maros-Pangkep tercatat ditetapkan pada 2009.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q20427744",
     "name": "Vihara Avalokitesvara Graha",
     "nameEn": null,
@@ -8290,72 +5452,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q20427744",
     "wikipedia": "https://id.wikipedia.org/wiki/Wihara_Avalokitesvara_Graha",
     "summary": "Wihara Avalokitesvara Graha adalah salah satu wihara Buddha di Tanjungpinang, Kepulauan Riau, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q12497259",
-    "name": "Masjid Agung Darussalam Sumbawa Barat",
-    "nameEn": "Darussalam Great Mosque",
-    "year": 2010,
-    "yearPrecision": "year",
-    "yearLabel": "2010",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -8.75344,
-      "lng": 116.85144
-    },
-    "province": "Nusa Tenggara Barat",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q12497259",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Agung_Darussalam_Sumbawa_Barat",
-    "summary": "Masjid Agung Darussalam Sumbawa Barat merupakan sebuah masjid yang terletak di Kabupaten Sumbawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q19728966",
-    "name": "Masjid Islamic Center Baitul Mukhlisin",
-    "nameEn": "Baitul Mukhlisin Islamic Center Mosque",
-    "year": 2010,
-    "yearPrecision": "year",
-    "yearLabel": "2010",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -5.01704,
-      "lng": 104.11546
-    },
-    "province": "Lampung",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q19728966",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Islamic_Center_Baitul_Mukhlisin",
-    "summary": "Masjid Islamic Center Baitul Mukhlisin merupakan sebuah masjid yang terletak di Kabupaten Lampung Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940237",
-    "name": "Museum Etnografi Sendawar",
-    "nameEn": null,
-    "year": 2010,
-    "yearPrecision": "year",
-    "yearLabel": "2010",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.23279,
-      "lng": 115.70146
-    },
-    "province": "Kalimantan Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940237",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Etnografi_Sendawar",
-    "summary": "Museum Etnografi Sendawar adalah sebuah museum umum yang terletak di Jl Perkantoran 6 Sendawar, Kabupaten Kutai Barat.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -8382,50 +5478,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q136304771",
-    "name": "Museum Sanggar Apapuhang",
-    "nameEn": "Sanggar Apapuhang Museum",
-    "year": 2010,
-    "yearPrecision": "year",
-    "yearLabel": "2010",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.63886,
-      "lng": 125.51338
-    },
-    "province": "Sulawesi Utara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Ansambel Musik Lide dari kepulauan Sangihe 3.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q136304771",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Sanggar_Apapuhang",
-    "summary": "Museum Sanggar Apapuhang adalah sebuah museum yang terletak di Desa Lenganeng, Tabukan Utara, Kabupaten Kepulauan Sangihe, Sulawesi Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97195716",
-    "name": "Rumah Budaya Sumba",
-    "nameEn": "Sumba Cultural House",
-    "year": 2010,
-    "yearPrecision": "year",
-    "yearLabel": "2010",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -9.43311,
-      "lng": 119.21477
-    },
-    "province": "Nusa Tenggara Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Sumba, its traditional house, and its people.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q97195716",
-    "wikipedia": "https://id.wikipedia.org/wiki/Rumah_Budaya_Sumba",
-    "summary": "Rumah Budaya Sumba adalah museum khusus yang digunakan untuk memperkenalkan sejarah dan budaya Sumba.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q16862716",
     "name": "Museum Benteng Heritage",
     "nameEn": "Benteng Heritage Museum",
@@ -8444,116 +5496,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q16862716",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Benteng_Heritage",
     "summary": "Museum Benteng Heritage adalah museum peranakan Tionghoa pertama dan satu-satunya di Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q20426381",
-    "name": "Bayt Al-Qur'an Al-Akbar",
-    "nameEn": null,
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.01146,
-      "lng": 104.70413
-    },
-    "province": "Sumatera Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q20426381",
-    "wikipedia": "https://id.wikipedia.org/wiki/Bayt_Al-Qur%27an_Al-Akbar",
-    "summary": "Bayt Al Quran Al-Akbar adalah museum yang berada di kota Palembang beralamat di Pondok Pesantren Al Ihsaniyah Gandus Palembang.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q17134727",
-    "name": "Lanskap kultur Provinsi Bali",
-    "nameEn": "Cultural Landscape of Bali Province: the Subak System as a Manifestation of the Tri Hita Karana Philosophy",
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -8.25917,
-      "lng": 115.40278
-    },
-    "province": "Bali",
-    "category": "lanskap",
-    "heritage": true,
-    "image": "Bali panorama.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q17134727",
-    "wikipedia": "https://id.wikipedia.org/wiki/Lanskap_kultur_Provinsi_Bali",
-    "summary": "Lanskap kultur Provinsi Bali adalah sebuah lanskap yang berada di Provinsi Bali, yang ditetapkan menjadi salah satu Situs Warisan Dunia UNESCO pada Tahun 2012.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q134726418",
-    "name": "Masjid Ihya As-Sunnah",
-    "nameEn": null,
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.48015,
-      "lng": 102.71907
-    },
-    "province": "Jambi",
-    "category": "islam",
-    "heritage": false,
-    "image": "Peresmian Masjid Ihya As-Sunnah.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q134726418",
-    "wikipedia": null,
-    "summary": "Masjid Ihya As-Sunnah di Jambi tercatat berdiri sekitar 2012.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q25460071",
-    "name": "Museum Bank Indonesia Surabaya",
-    "nameEn": "Bank Indonesia Museum, Surabaya",
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -7.23533,
-      "lng": 112.73681
-    },
-    "province": "Jawa Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Bank Indonesia Surabaya.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q25460071",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Bank_Indonesia_Surabaya",
-    "summary": "Cagar Budaya Bank Indonesia terletak di Surabaya, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940790",
-    "name": "Museum Kata Andrea Hirata",
-    "nameEn": "Kata Andrea Hirata Museum",
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.9674,
-      "lng": 108.1641
-    },
-    "province": "Bangka Belitung",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Kata Andrea Hirata.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q108940790",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kata_Andrea_Hirata",
-    "summary": "Museum Kata Andrea Hirata adalah museum khusus yang koleksinya menampilkan karya sastra dan lukisan yang dibuat dan dimiliki oleh Andrea Hirata.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -8624,50 +5566,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q66023240",
-    "name": "Subak Landscape of Catur Angga Batukaru",
-    "nameEn": null,
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -8.3436,
-      "lng": 115.1222
-    },
-    "province": "",
-    "category": "lanskap",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66023240",
-    "wikipedia": null,
-    "summary": "Subak Landscape of Catur Angga Batukaru tercatat ditetapkan pada 2012.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q66023239",
-    "name": "Subak Landscape of Pekerisan Watershed",
-    "nameEn": null,
-    "year": 2012,
-    "yearPrecision": "year",
-    "yearLabel": "2012",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -8.4294,
-      "lng": 115.3122
-    },
-    "province": "",
-    "category": "lanskap",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66023239",
-    "wikipedia": null,
-    "summary": "Subak Landscape of Pekerisan Watershed tercatat ditetapkan pada 2012.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q136328239",
     "name": "Museum Colliq Pujie",
     "nameEn": "Colliq Pujie Museum",
@@ -8708,28 +5606,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q97198871",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Pahlawan_Nasional_Jamin_Gintings",
     "summary": "Museum Pahlawan Nasional Letjen Jamin Gintings adalah museum khusus yang diresmikan pada tanggal 17 September 2013.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108945359",
-    "name": "Museum PDAM Intan Banjar",
-    "nameEn": null,
-    "year": 2013,
-    "yearPrecision": "year",
-    "yearLabel": "2013",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -3.4307,
-      "lng": 114.83976
-    },
-    "province": "Kalimantan Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108945359",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_PDAM_Intan_Banjar",
-    "summary": "Museum PDAM Intan Banjar adalah sebuah museum yang terletak di Jalan Comet Raya, Kelurahan Loktabat Utara, Kecamatan Banjarbaru Utara, Kota Banjarbaru, Provinsi Kalimantan Selatan.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -8778,50 +5654,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q108940367",
-    "name": "Museum Anti Narkoba",
-    "nameEn": "Anti-drug museum",
-    "year": 2014,
-    "yearPrecision": "year",
-    "yearLabel": "2014",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 1.18306,
-      "lng": 124.79336
-    },
-    "province": "Sulawesi Utara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940367",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Anti_Narkoba",
-    "summary": "Museum Anti Narkoba atau yang dikenal juga sebagai Wale Anti Narkoba adalah museum bertema narkoba pertama yang ada di Indonesia, tepatnya berada di Kecamatan Tompaso, Kabupaten Minahasa, Sulawesi Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97198862",
-    "name": "Museum Kota Lhokseumawe",
-    "nameEn": "Lhokseumawe Museum",
-    "year": 2014,
-    "yearPrecision": "year",
-    "yearLabel": "2014",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.18055,
-      "lng": 97.14054
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q97198862",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kota_Lhokseumawe",
-    "summary": "Museum Kota Lhokseumawe adalah museum yang terletak di Kota Lhokseumawe yang berdiri pada tahun 2014.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q97306880",
     "name": "Museum Menara Gentala Arasy",
     "nameEn": "Gentala Arasy Tower Museum",
@@ -8840,28 +5672,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q97306880",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Menara_Gentala_Arasy",
     "summary": "Museum Menara Gentala Arasy adalah museum yang menggambarkan perkembangan Islam di Provinsi Jambi.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108934715",
-    "name": "Museum Songket",
-    "nameEn": "Songket Museum",
-    "year": 2014,
-    "yearPrecision": "year",
-    "yearLabel": "2014",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -2.99684,
-      "lng": 104.74976
-    },
-    "province": "Sumatera Selatan",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108934715",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Songket",
-    "summary": "Museum Songket adalah salah satu museum yang terdapat di Kota Palembang.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -8932,72 +5742,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q65203948",
-    "name": "Museum Linggam Cahaya",
-    "nameEn": "Linggam Cahaya Museum",
-    "year": 2015,
-    "yearPrecision": "year",
-    "yearLabel": "2015",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.21614,
-      "lng": 104.60086
-    },
-    "province": "Kepulauan Riau",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q65203948",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Linggam_Cahaya",
-    "summary": "Museum Linggam Cahaya adalah museum di Komplek Istana Damnah, Jl. Raja Muhammad Yusuf, Daik, Kabupaten Lingga, Provinsi Kepulauan Riau.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97374869",
-    "name": "Museum Pedir",
-    "nameEn": "Pedir Museum",
-    "year": 2015,
-    "yearPrecision": "year",
-    "yearLabel": "2015",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.25827,
-      "lng": 96.07163
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Pedir Museum.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q97374869",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Pedir",
-    "summary": "Pedir Museum atau Museum Manuskrip Lueng Putu adalah sebuah museum yang terletak di Blang Glong, Pidie Jaya dan memiliki cabang di Punge Blang Cut, Banda Aceh.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940255",
-    "name": "Museum Purbakala Provinsi Gorontalo",
-    "nameEn": null,
-    "year": 2015,
-    "yearPrecision": "year",
-    "yearLabel": "2015",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 0.53602,
-      "lng": 123.07874
-    },
-    "province": "Gorontalo",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940255",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Purbakala_Provinsi_Gorontalo",
-    "summary": "Museum Purbakala Provinsi Gorontalo adalah sebuah museum yang terletak di Jalan By Pass, Kelurahan Tamalate, Kecamatan Kota Timur, Kota Gorontalo, Provinsi Gorontalo, Indonesia berada di titik koordinat: 00 32’ 09” Lintang Utara dan 1230 04’ 43” Bujur Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q109354933",
     "name": "Museum Rempah-rempah",
     "nameEn": "Spice Museum",
@@ -9042,28 +5786,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q99439928",
-    "name": "Indonesian Islamic Art Museum",
-    "nameEn": null,
-    "year": 2016,
-    "yearPrecision": "year",
-    "yearLabel": "2016",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.86683,
-      "lng": 112.36159
-    },
-    "province": "Jawa Timur",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Indonesian Islamic Art Museum.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q99439928",
-    "wikipedia": "https://id.wikipedia.org/wiki/Indonesian_Islamic_Art_Museum",
-    "summary": "Indonesian Islamic Art Museum atau Museum Islam adalah museum sejarah Islam Indonesia dan dunia yang berlokasi di Jl. Raya Paciran, Lamongan, Jawa Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q61118957",
     "name": "Masjid Ramlie Musofa",
     "nameEn": "Ramlie Musofa Mosque",
@@ -9082,28 +5804,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q61118957",
     "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Ramlie_Musofa",
     "summary": "Masjid Ramlie Musofa terletak di Jakarta Utara, Daerah Khusus Ibukota Jakarta.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q97198850",
-    "name": "Museum Kota Langsa",
-    "nameEn": "Langsa Museum",
-    "year": 2016,
-    "yearPrecision": "year",
-    "yearLabel": "2016",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 4.47123,
-      "lng": 97.96758
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Langsa Bale Juang.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q97198850",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kota_Langsa",
-    "summary": "Museum Kota Langsa adalah museum umum yang berada di Jl. Ahmad Yani, Kota Langsa, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -9152,72 +5852,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q109434545",
-    "name": "Museum Tari dan Musik Nusantara",
-    "nameEn": "Archipelago Dance and Music Museum",
-    "year": 2016,
-    "yearPrecision": "year",
-    "yearLabel": "2016",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.29892,
-      "lng": 106.73353
-    },
-    "province": "Banten",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q109434545",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Tari_dan_Musik_Nusantara",
-    "summary": "Museum Tari dan Musik Nusantara merupakan museum khusus yang didirikan untuk menyimpan data dan dokumentasi tari dan musik di Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q115863865",
-    "name": "Museum Balai Rung Sri",
-    "nameEn": "Balai Rung Sri Museum",
-    "year": 2017,
-    "yearPrecision": "year",
-    "yearLabel": "2017",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": 0.79684,
-      "lng": 102.04489
-    },
-    "province": "Riau",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q115863865",
-    "wikipedia": null,
-    "summary": "Museum Balai Rung Sri di Riau tercatat ditetapkan pada 2017.",
-    "summarySource": "templat",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108940407",
-    "name": "Museum Bharugano Wuna",
-    "nameEn": "Bharugano Wuna Museum",
-    "year": 2017,
-    "yearPrecision": "year",
-    "yearLabel": "2017",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -4.83257,
-      "lng": 122.72763
-    },
-    "province": "Sulawesi Tenggara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108940407",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Bharugano_Wuna",
-    "summary": "Museum Bharugano Wuna adalah sebuah museum yang terletak di Kelurahan Wamponiki, Kecamatan Katobu, Kabupaten Muna, Provinsi Sulawesi Tenggara, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q126190922",
     "name": "Museum Kota Samarinda",
     "nameEn": "Samarinda Museum",
@@ -9236,50 +5870,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q126190922",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kota_Samarinda",
     "summary": "Museum Kota Samarinda atau dikenal juga dengan Museum Samarendah adalah museum yang berlokasi di Jalan Bhayangkara, kelurahan Bugis, Kecamatan Samarinda Kota, Kota Samarinda, Kalimantan Timur.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q61356668",
-    "name": "Museum Samudera Pasai",
-    "nameEn": "Samudera Pasai Museum",
-    "year": 2017,
-    "yearPrecision": "year",
-    "yearLabel": "2017",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.13259,
-      "lng": 97.2018
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q61356668",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Islam_Samudra_Pasai",
-    "summary": "Museum Samudra Pasai terdapat di Desa Beuringen, kecamatan Samudera, Aceh Utara.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q64681279",
-    "name": "Museum Uang Sumatra",
-    "nameEn": "Sumatran Numismatic Museum",
-    "year": 2017,
-    "yearPrecision": "year",
-    "yearLabel": "2017",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.5819,
-      "lng": 98.68236
-    },
-    "province": "Sumatera Utara",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Uang Sumatera.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q64681279",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Uang_Sumatera",
-    "summary": "Museum Uang Sumatera adalah museum uang pertama yang ada di Sumatra yang diresmikan pada tanggal 2 Mei 2017 oleh Gubernur Sumatera Utara.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   },
@@ -9303,94 +5893,6 @@
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Multatuli",
     "summary": "Museum Multatuli adalah museum umum yang menempati bekas Kawedanaan Rangkasbitung.",
     "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q108948578",
-    "name": "Museum Batam Raja Ali Haji",
-    "nameEn": "Raja Haji Ali Museum",
-    "year": 2019,
-    "yearPrecision": "year",
-    "yearLabel": "2019",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 1.12978,
-      "lng": 104.05371
-    },
-    "province": "Kepulauan Riau",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q108948578",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Batam_Raja_Ali_Haji",
-    "summary": "Museum Batam Raja Ali Haji adalah sebuah museum yang terletak di Kota Batam, Provinsi Kepulauan Riau, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q126126047",
-    "name": "Museum Kota Juang Bireuen",
-    "nameEn": "Kota Juang Bireuen Museum",
-    "year": 2019,
-    "yearPrecision": "year",
-    "yearLabel": "2019",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.20808,
-      "lng": 96.69939
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": "Museum Kota Juang Bireuen 02.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q126126047",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kota_Juang_Bireuen",
-    "summary": "Museum Kota Juang Bireuen adalah museum yang terletak di jalan di Gampong Baro, Kota Juang, Bireuen.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q115861089",
-    "name": "Museum Perjuangan Pers Sumatera Utara",
-    "nameEn": "North Sumatra Press Struggle Museum",
-    "year": 2019,
-    "yearPrecision": "year",
-    "yearLabel": "2019",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 3.58581,
-      "lng": 98.65218
-    },
-    "province": "",
-    "category": "kemerdekaan",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q115861089",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Perjuangan_Pers_Sumatera_Utara",
-    "summary": "Museum Perjuangan Pers Sumatera Utara adalah museum yang menyimpan koleksi-koleksi seputar sejarah dan perkembangan media massa (pers) di Sumatera Utara, khususnya untuk wilayah Kota Medan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q66057597",
-    "name": "Ombilin Railway",
-    "nameEn": null,
-    "year": 2019,
-    "yearPrecision": "year",
-    "yearLabel": "2019",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -0.6839,
-      "lng": 100.777
-    },
-    "province": "",
-    "category": "lainnya",
-    "heritage": true,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q66057597",
-    "wikipedia": null,
-    "summary": "Ombilin Railway tercatat ditetapkan pada 2019.",
-    "summarySource": "templat",
     "status": "perlu-cek"
   },
   {
@@ -9438,116 +5940,6 @@
     "status": "perlu-cek"
   },
   {
-    "id": "wd-Q2198662",
-    "name": "Stasiun Padang Panjang",
-    "nameEn": "Padang Panjang railway station",
-    "year": 2019,
-    "yearPrecision": "year",
-    "yearLabel": "2019",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -0.46337,
-      "lng": 100.395
-    },
-    "province": "Sumatera Barat",
-    "category": "kolonial",
-    "heritage": true,
-    "image": "Ruang tunggu (kemungkinan) Stasiun Padang Panjang.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q2198662",
-    "wikipedia": "https://id.wikipedia.org/wiki/Stasiun_Padang_Panjang",
-    "summary": "Stasiun Padang Panjang (PP) adalah stasiun kereta api nonaktif kelas II yang terletak di Jalan Sutan Syahrir, Silaing Atas, Padang Panjang Barat, Padang Panjang.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q16965955",
-    "name": "Tambang Batu Bara Ombilin",
-    "nameEn": "Ombilin coal mine",
-    "year": 2019,
-    "yearPrecision": "year",
-    "yearLabel": "2019",
-    "kind": "ditetapkan",
-    "coords": {
-      "lat": -0.68333,
-      "lng": 100.767
-    },
-    "province": "Sumatera Barat",
-    "category": "lainnya",
-    "heritage": true,
-    "image": "COLLECTIE TROPENMUSEUM Een ingang van de Ombilin steenkoolmijnen TMnr 20018524.jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q16965955",
-    "wikipedia": "https://id.wikipedia.org/wiki/Tambang_Batu_Bara_Ombilin",
-    "summary": "Tambang Batu Bara Ombilin adalah tambang batu bara yang terletak dekat Sawahlunto, Sumatera Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q115862606",
-    "name": "Museum Pidie Jaya",
-    "nameEn": "Pidie Jaya Museum",
-    "year": 2020,
-    "yearPrecision": "year",
-    "yearLabel": "2020",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.22967,
-      "lng": 96.24204
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q115862606",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Kabupaten_Pidie_Jaya",
-    "summary": "Museum Kabupaten Pidie Jaya berlokasi di Taman Kota Pidie Jaya, Sisi barat Komplek Perkantoran Bupati, Gampong Manyang Lamcok, Kecamatan Meureudu, Kabupaten Pidie Jaya, Provinsi Aceh, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q128034832",
-    "name": "Istana Garuda",
-    "nameEn": "Garuda Palace",
-    "year": 2022,
-    "yearPrecision": "year",
-    "yearLabel": "2022",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -0.96061,
-      "lng": 116.69366
-    },
-    "province": "Kalimantan Timur",
-    "category": "keraton",
-    "heritage": false,
-    "image": "President Joko Widodo inspecting the construction of the Presidential Palace in Nusantara (5 June 2024).jpg",
-    "wikidata": "https://www.wikidata.org/wiki/Q128034832",
-    "wikipedia": "https://id.wikipedia.org/wiki/Istana_Garuda",
-    "summary": "Istana Garuda adalah salah satu dari delapan istana kepresidenan di Indonesia, terletak di atas bukit yang menghadap ke barat daya Plaza Seremoni dan Bukit Bendera di Nusantara, calon ibu kota Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q62030328",
-    "name": "Masjid Al-Jabbar",
-    "nameEn": "Al-Jabbar Mosque",
-    "year": 2022,
-    "yearPrecision": "year",
-    "yearLabel": "2022",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.9481,
-      "lng": 107.7036
-    },
-    "province": "Jawa Barat",
-    "category": "islam",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q62030328",
-    "wikipedia": "https://id.wikipedia.org/wiki/Masjid_Raya_Al-Jabbar",
-    "summary": "Masjid Raya Al-Jabbar, disingkat MRAJ atau yang lebih dikenal dengan Masjid Terapung Gedebage adalah sebuah masjid yang berada di Kota Bandung, Provinsi Jawa Barat, Indonesia.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
     "id": "wd-Q131757594",
     "name": "Museum Jenderal M Jusuf",
     "nameEn": "Jenderal M Jusuf Museum",
@@ -9566,50 +5958,6 @@
     "wikidata": "https://www.wikidata.org/wiki/Q131757594",
     "wikipedia": "https://id.wikipedia.org/wiki/Museum_Jenderal_M._Jusuf",
     "summary": "Museum Jenderal M. Jusuf adalah museum yang berada di Makassar, Sulawesi Selatan.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q136304585",
-    "name": "Museum Meuseuraya",
-    "nameEn": null,
-    "year": 2024,
-    "yearPrecision": "year",
-    "yearLabel": "2024",
-    "kind": "dibangun",
-    "coords": {
-      "lat": 5.29926,
-      "lng": 95.59722
-    },
-    "province": "Aceh",
-    "category": "lainnya",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q136304585",
-    "wikipedia": "https://id.wikipedia.org/wiki/Museum_Meuseuraya",
-    "summary": "Museum Meuseuraya adalah sebuah museum yang berlokasi di Kabupaten Aceh Besar, Aceh.",
-    "summarySource": "wikipedia-id",
-    "status": "perlu-cek"
-  },
-  {
-    "id": "wd-Q137190774",
-    "name": "Gereja Santo Yohanes Paulus II, Rawalumbu",
-    "nameEn": "Santo Yohanes Paulus II Rawalumbu",
-    "year": 2025,
-    "yearPrecision": "year",
-    "yearLabel": "2025",
-    "kind": "dibangun",
-    "coords": {
-      "lat": -6.30332,
-      "lng": 106.98983
-    },
-    "province": "Jawa Barat",
-    "category": "kolonial",
-    "heritage": false,
-    "image": null,
-    "wikidata": "https://www.wikidata.org/wiki/Q137190774",
-    "wikipedia": "https://id.wikipedia.org/wiki/Gereja_Santo_Yohanes_Paulus_II,_Rawalumbu",
-    "summary": "Gereja Santo Yohanes Paulus II adalah sebuah gereja stasi Katolik yang berlokasi di Kota Bekasi, Jawa Barat, Indonesia.",
     "summarySource": "wikipedia-id",
     "status": "perlu-cek"
   }

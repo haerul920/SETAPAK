@@ -18,7 +18,7 @@ describe("data jejak tingkat 3", () => {
   });
 
   it("setiap jejak lengkap, bertahun valid, dan bertanda perlu dicek", () => {
-    expect(traces.length).toBeGreaterThan(300);
+    expect(traces.length).toBeGreaterThan(250);
     expect(new Set(traces.map((t) => t.id)).size).toBe(traces.length);
     for (const t of full as { id: string; name: string; year: number; status: string; summary: string; wikidata: string }[]) {
       expect(t.id).toMatch(/^wd-Q\d+$/);

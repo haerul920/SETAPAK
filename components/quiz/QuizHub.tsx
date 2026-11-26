@@ -1,8 +1,10 @@
 "use client";
 
 import { CalendarDays, Clock3, ListOrdered, MapPin, Scale, Target } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { motion } from "motion/react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { FilmGrain } from "@/components/background/FilmGrain";
+import { gsap, useGSAP } from "@/lib/gsap";
 import { ERA_PRESETS } from "@/lib/peta-time";
 import { ALL_TIME, dailyQuestions, dateKey, LEVELS, shareGrid, type LevelChoice, type QuizMode, type YearRange } from "@/lib/quiz";
 import { useQuizStore } from "@/lib/quiz-store";
@@ -24,15 +26,16 @@ const MODE_ICON: Record<QuizMode, typeof Clock3> = {
 type Screen = { kind: "hub" } | { kind: "play"; key: number } | { kind: "summary"; played: Played[]; score: number };
 
 /**
- * Halaman /kuis (docs/KUIS.md): pilihan mode berbentuk kartu besar, rentang masa, dan tingkat
- * (Santai, Sedang, Ahli, atau Adaptif sebagai bawaan). Tidak memecah guliran menjadi bab.
+ * Halaman /kuis (docs/KUIS.md): pilihan mode berbentuk kartu besar (default Tantangan Harian),
+ * rentang masa, dan tingkat (Santai, Sedang, Ahli, atau Adaptif sebagai bawaan).
  */
 export function QuizHub() {
-  const { t, lang } = useCopy();
-  const [mode, setMode] = useState<QuizMode>("tebak-tahun");
+  const { t } = useCopy();
+  const [mode, setMode] = useState<QuizMode>("harian");
   const [rangeId, setRangeId] = useState("semua");
   const [level, setLevel] = useState<LevelChoice>("adaptif");
   const [screen, setScreen] = useState<Screen>({ kind: "hub" });
+  const hubRef = useRef<HTMLDivElement>(null);
   const addScore = useQuizStore((s) => s.addScore);
   const setDaily = useQuizStore((s) => s.setDaily);
   const daily = useQuizStore((s) => s.daily);
@@ -42,6 +45,20 @@ export function QuizHub() {
   useEffect(() => {
     void useQuizStore.persist.rehydrate();
   }, []);
+
+  useGSAP(
+    () => {
+      if (screen.kind !== "hub" || !hubRef.current) return;
+      const cards = hubRef.current.querySelectorAll("[data-quiz-card]");
+      if (!cards.length) return;
+      gsap.fromTo(
+        cards,
+        { opacity: 0, y: 18 },
+        { opacity: 1, y: 0, duration: 0.45, stagger: 0.05, ease: "power2.out" }
+      );
+    },
+    { dependencies: [screen.kind], scope: hubRef }
+  );
 
   const range: YearRange = useMemo(() => {
     const p = ERA_PRESETS.find((x) => x.id === rangeId);
@@ -64,7 +81,7 @@ export function QuizHub() {
       <FilmGrain />
       <div className="relative z-10">
         {screen.kind === "hub" && (
-          <div className="mx-auto max-w-5xl">
+          <div ref={hubRef} className="mx-auto max-w-5xl">
             <h1 className="font-display text-4xl font-semibold sm:text-5xl">{t.quiz.title}</h1>
             <p className="mt-2 max-w-2xl text-lg opacity-85">{t.quiz.intro}</p>
 
@@ -73,13 +90,16 @@ export function QuizHub() {
                 const Icon = MODE_ICON[m];
                 const sel = mode === m;
                 return (
-                  <div key={m}>
-                    <button
+                  <div key={m} data-quiz-card>
+                    <motion.button
                       type="button"
                       role="radio"
                       aria-checked={sel}
+                      whileHover={{ y: -3, scale: 1.015 }}
+                      whileTap={{ scale: 0.98 }}
+                      transition={{ type: "spring", stiffness: 420, damping: 26 }}
                       onClick={() => setMode(m)}
-                      className={cn("flex h-full w-full flex-col gap-2 rounded-3xl border p-5 text-left transition-[border-color,background-color,transform] hover:-translate-y-0.5", sel ? "border-[var(--accent)] bg-[var(--accent)]/10" : "border-current/20 bg-black/20 hover:border-[var(--accent)]/60")}
+                      className={cn("flex h-full w-full flex-col gap-2 rounded-3xl border p-5 text-left transition-[border-color,background-color]", sel ? "border-[var(--accent)] bg-[var(--accent)]/10" : "border-current/20 bg-black/20 hover:border-[var(--accent)]/60")}
                     >
                       <span className="flex items-center gap-2">
                         <Icon className="h-6 w-6 text-[var(--accent)]" aria-hidden />
@@ -87,7 +107,7 @@ export function QuizHub() {
                       </span>
                       <span className="text-sm opacity-80">{t.quiz.modes[m].desc}</span>
                       {m === "harian" && doneToday && <span className="font-mono text-xs text-verified">{t.quiz.dailyDone}: {shareGrid(doneToday.results)}</span>}
-                    </button>
+                    </motion.button>
                   </div>
                 );
               })}
@@ -98,10 +118,18 @@ export function QuizHub() {
                 <fieldset>
                   <legend className="font-mono text-[11px] uppercase tracking-widest opacity-75">{t.quiz.range}</legend>
                   <div className="mt-2 flex flex-wrap gap-2">
-                    {[{ id: "semua", label: t.quiz.rangeAll }, ...ERA_PRESETS.map((p) => ({ id: p.id, label: lang === "en" ? p.en : p.id_ }))].map((r) => (
-                      <button key={r.id} type="button" aria-pressed={rangeId === r.id} onClick={() => setRangeId(r.id)} className={cn("rounded-full border px-3.5 py-2 text-sm", rangeId === r.id ? "border-[var(--accent)] bg-[var(--accent)] text-[#0d0b09]" : "border-current/25 hover:border-[var(--accent)]")}>
+                    {[{ id: "semua", label: t.quiz.rangeAll }, ...ERA_PRESETS.map((p) => ({ id: p.id, label: p.id_ }))].map((r) => (
+                      <motion.button
+                        key={r.id}
+                        type="button"
+                        whileHover={{ scale: 1.04 }}
+                        whileTap={{ scale: 0.96 }}
+                        aria-pressed={rangeId === r.id}
+                        onClick={() => setRangeId(r.id)}
+                        className={cn("rounded-full border px-3.5 py-2 text-sm transition-colors", rangeId === r.id ? "border-[var(--accent)] bg-[var(--accent)] text-[#0d0b09]" : "border-current/25 hover:border-[var(--accent)]")}
+                      >
                         {r.label}
-                      </button>
+                      </motion.button>
                     ))}
                   </div>
                 </fieldset>
@@ -109,9 +137,17 @@ export function QuizHub() {
                   <legend className="font-mono text-[11px] uppercase tracking-widest opacity-75">{t.quiz.level}</legend>
                   <div className="mt-2 flex flex-wrap gap-2">
                     {(["adaptif", ...LEVELS] as LevelChoice[]).map((l) => (
-                      <button key={l} type="button" aria-pressed={level === l} onClick={() => setLevel(l)} className={cn("rounded-full border px-3.5 py-2 text-sm", level === l ? "border-[var(--accent)] bg-[var(--accent)] text-[#0d0b09]" : "border-current/25 hover:border-[var(--accent)]")}>
+                      <motion.button
+                        key={l}
+                        type="button"
+                        whileHover={{ scale: 1.04 }}
+                        whileTap={{ scale: 0.96 }}
+                        aria-pressed={level === l}
+                        onClick={() => setLevel(l)}
+                        className={cn("rounded-full border px-3.5 py-2 text-sm transition-colors", level === l ? "border-[var(--accent)] bg-[var(--accent)] text-[#0d0b09]" : "border-current/25 hover:border-[var(--accent)]")}
+                      >
                         {t.quiz.levels[l]}
-                      </button>
+                      </motion.button>
                     ))}
                   </div>
                   <p className="mt-2 text-xs opacity-70">{t.quiz.levelHint}</p>
@@ -120,14 +156,17 @@ export function QuizHub() {
             )}
 
             <div className="mt-8">
-              <button
+              <motion.button
                 type="button"
+                whileHover={{ scale: 1.04 }}
+                whileTap={{ scale: 0.96 }}
+                transition={{ type: "spring", stiffness: 420, damping: 24 }}
                 onClick={() => (mode === "harian" && doneToday ? setScreen({ kind: "summary", played: [], score: doneToday.score }) : setScreen({ kind: "play", key: Date.now() }))}
                 className="rounded-full bg-[var(--accent)] px-8 py-3.5 text-lg font-semibold text-[#0d0b09]"
                 data-quiz-start
               >
                 {mode === "harian" && doneToday ? t.quiz.dailyAgain : t.quiz.start}
-              </button>
+              </motion.button>
             </div>
           </div>
         )}

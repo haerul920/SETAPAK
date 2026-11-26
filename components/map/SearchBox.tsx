@@ -1,6 +1,7 @@
 "use client";
 
 import { Search } from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { localizeEvent, localizeSite } from "@/lib/i18n";
 import { eventsBySite, rangeAround, search, type SearchHit } from "@/lib/peta-data";
@@ -95,23 +96,40 @@ export function SearchBox() {
           data-peta-search
         />
       </div>
-      {open && q.trim().length >= 2 && (
-        <ul id={`${id}-list`} role="listbox" className="panel-surface absolute inset-x-0 top-full z-30 mt-1 max-h-72 overflow-y-auto rounded-2xl p-1 shadow-xl" data-lenis-prevent>
-          {hits.length === 0 && <li className="px-3 py-2 text-sm opacity-70">{t.peta.searchNone}</li>}
-          {hits.map((h, i) => {
-            const label = h.kind === "site" ? localizeSite(h.site, lang).name : localizeEvent(h.event, lang).title;
-            const sub = h.kind === "site" ? h.site.location : `${localizeEvent(h.event, lang).dateLabel}${h.event.siteSlug && siteBySlug[h.event.siteSlug] ? ` · ${localizeSite(siteBySlug[h.event.siteSlug], lang).name}` : ""}`;
-            return (
-              <li key={`${h.kind}-${label}-${i}`} id={`${id}-o${i}`} role="option" aria-selected={i === active}>
-                <button type="button" onPointerDown={(e) => e.preventDefault()} onClick={() => pick(h)} className={i === active ? "w-full rounded-xl bg-current/10 px-3 py-2 text-left" : "w-full rounded-xl px-3 py-2 text-left hover:bg-current/5"}>
-                  <span className="block text-sm">{label}</span>
-                  <span className="block font-mono text-[11px] opacity-70">{sub}</span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      )}
+      <AnimatePresence>
+        {open && q.trim().length >= 2 && (
+          <motion.ul
+            id={`${id}-list`}
+            role="listbox"
+            initial={{ opacity: 0, y: -6, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -4, scale: 0.98 }}
+            transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
+            className="panel-surface absolute inset-x-0 top-full z-30 mt-1 max-h-72 overflow-y-auto rounded-2xl p-1 shadow-xl"
+            data-lenis-prevent
+          >
+            {hits.length === 0 && <li className="px-3 py-2 text-sm opacity-70">{t.peta.searchNone}</li>}
+            {hits.map((h, i) => {
+              const label = h.kind === "site" ? localizeSite(h.site, lang).name : localizeEvent(h.event, lang).title;
+              const sub = h.kind === "site" ? h.site.location : `${localizeEvent(h.event, lang).dateLabel}${h.event.siteSlug && siteBySlug[h.event.siteSlug] ? ` · ${localizeSite(siteBySlug[h.event.siteSlug], lang).name}` : ""}`;
+              return (
+                <li key={`${h.kind}-${label}-${i}`} id={`${id}-o${i}`} role="option" aria-selected={i === active}>
+                  <motion.button
+                    type="button"
+                    whileHover={{ x: 2 }}
+                    onPointerDown={(e) => e.preventDefault()}
+                    onClick={() => pick(h)}
+                    className={i === active ? "w-full rounded-xl bg-current/10 px-3 py-2 text-left" : "w-full rounded-xl px-3 py-2 text-left hover:bg-current/5"}
+                  >
+                    <span className="block text-sm">{label}</span>
+                    <span className="block font-mono text-[11px] opacity-70">{sub}</span>
+                  </motion.button>
+                </li>
+              );
+            })}
+          </motion.ul>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

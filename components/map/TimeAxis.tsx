@@ -1,14 +1,15 @@
 "use client";
 
 import { ChevronDown, Pause, Play, RotateCcw } from "lucide-react";
+import { motion } from "motion/react";
 import { useMemo, useRef } from "react";
+import { gsap, useGSAP } from "@/lib/gsap";
 import { EMPTY_FILTERS, histogram, type Filters } from "@/lib/peta-data";
 import { usePetaStore } from "@/lib/peta-store";
-import { AXIS_MODES, ERA_PRESETS, keyStep, normalizeRange, PLAY_SPEEDS, posToYear, yearToPos, type AxisMode } from "@/lib/peta-time";
+import { ERA_PRESETS, keyStep, normalizeRange, posToYear, yearToPos } from "@/lib/peta-time";
 import { END_YEAR, formatYear, groupDigits, tickLabel, yearParts } from "@/lib/time-scale";
 import { useCopy } from "@/lib/useCopy";
 import { cn } from "@/lib/utils";
-import { KingdomBands } from "./KingdomBands";
 
 const BINS = 120;
 /** Setengah lebar jendela mode "satu titik" dalam satuan posisi sumbu. */
@@ -55,9 +56,9 @@ function formatRangeDisplay(from: number, to: number, lang: "id" | "en"): string
 }
 
 /**
- * Sumbu waktu (docs/PETA_WAKTU.md bagian 2): dua pegangan untuk rentang atau satu titik, bagian
- * tengah diseret untuk menggeser, histogram kepadatan, skala Linear/Logaritmik/Seperti guliran,
- * tombol putar dengan kecepatan, pintasan masa, dan pita kerajaan di bawahnya.
+ * Sumbu waktu (skala default "Seperti guliran"): dua pegangan untuk rentang atau satu titik,
+ * bagian tengah diseret untuk menggeser, histogram kepadatan dengan animasi GSAP, tombol putar,
+ * dan pintasan masa beranimasi Motion.
  */
 export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
   const { t, lang } = useCopy();
@@ -65,15 +66,13 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
   const mode = usePetaStore((s) => s.mode);
   const point = usePetaStore((s) => s.point);
   const playing = usePetaStore((s) => s.playing);
-  const speed = usePetaStore((s) => s.speed);
   const setRange = usePetaStore((s) => s.setRange);
-  const setMode = usePetaStore((s) => s.setMode);
   const setPoint = usePetaStore((s) => s.setPoint);
   const setPlaying = usePetaStore((s) => s.setPlaying);
-  const setSpeed = usePetaStore((s) => s.setSpeed);
   const timeAxisCollapsed = usePetaStore((s) => s.timeAxisCollapsed);
   const setTimeAxisCollapsed = usePetaStore((s) => s.setTimeAxisCollapsed);
   const track = useRef<HTMLDivElement>(null);
+  const histoRef = useRef<SVGSVGElement>(null);
   const drag = useRef<{ kind: "from" | "to" | "mid" | "point"; start: number; from: number; to: number } | null>(null);
 
   const pFrom = yearToPos(mode, range.from);
@@ -82,6 +81,20 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
   const bins = useMemo(() => histogram((y) => yearToPos(mode, y), BINS, filters), [mode, filters]);
   const maxBin = Math.max(1, ...bins);
   const ticks = useMemo(() => [0, 0.2, 0.4, 0.6, 0.8, 1].map((p) => ({ p, year: p === 1 ? END_YEAR : niceYear(posToYear(mode, p)) })), [mode]);
+
+  useGSAP(
+    () => {
+      if (!histoRef.current) return;
+      const rects = histoRef.current.querySelectorAll("rect");
+      if (!rects.length) return;
+      gsap.fromTo(
+        rects,
+        { scaleY: 0, transformOrigin: "50% 100%" },
+        { scaleY: 1, duration: 0.55, stagger: 0.004, ease: "power2.out" }
+      );
+    },
+    { dependencies: [mode], scope: histoRef }
+  );
 
   const posOf = (clientX: number) => {
     const r = track.current!.getBoundingClientRect();
@@ -123,7 +136,6 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
   const trackDown = (e: React.PointerEvent) => {
     const p = posOf(e.clientX);
     if (point) return applyPoint(p);
-    // klik di trek: pegangan terdekat pindah ke titik itu
     if (Math.abs(p - pFrom) <= Math.abs(p - pTo)) apply(Math.min(p, pTo), pTo);
     else apply(pFrom, Math.max(p, pFrom));
   };
@@ -147,24 +159,29 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
   };
 
   const label = point ? formatYear((range.from + range.to) / 2, lang) : formatRangeDisplay(range.from, range.to, lang);
-  const modeLabel: Record<AxisMode, string> = { log: t.peta.axisLog, linear: t.peta.axisLinear, scroll: t.peta.axisScroll };
-  const handleClass = "absolute top-1/2 z-10 h-7 w-3.5 -translate-x-1/2 -translate-y-1/2 cursor-ew-resize touch-none rounded-md border-2 border-[#0d0b09] bg-[var(--accent)] shadow-md outline-none focus-visible:ring-2 focus-visible:ring-white";
+  const handleClass = "absolute top-1/2 z-10 h-7 w-3.5 -translate-x-1/2 -translate-y-1/2 cursor-ew-resize touch-none rounded-md border-2 border-[#0d0b09] bg-[var(--accent)] shadow-md outline-none transition-transform hover:scale-110 focus-visible:ring-2 focus-visible:ring-white";
 
   return (
     <section aria-label={t.peta.axis}>
-      <div className="flex flex-wrap items-center gap-x-2 sm:gap-x-2.5 md:gap-x-3 gap-y-2">
-        <button
+      <div className="flex flex-wrap items-center gap-x-1.5 sm:gap-x-2.5 md:gap-x-3 gap-y-1.5">
+        <motion.button
           type="button"
+          whileHover={{ scale: 1.07 }}
+          whileTap={{ scale: 0.93 }}
+          transition={{ type: "spring", stiffness: 420, damping: 24 }}
           onClick={() => usePetaStore.getState().togglePlay()}
           aria-pressed={playing}
           aria-label={playing ? t.peta.pause : t.peta.play}
           title={`${playing ? t.peta.pause : t.peta.play} (spasi)`}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[var(--accent)] text-[#0d0b09]"
+          className="inline-flex h-8 w-8 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-full bg-[var(--accent)] text-[#0d0b09]"
         >
-          {playing ? <Pause className="h-5 w-5" aria-hidden /> : <Play className="h-5 w-5" aria-hidden />}
-        </button>
-        <button
+          {playing ? <Pause className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden /> : <Play className="h-4 w-4 sm:h-5 sm:w-5" aria-hidden />}
+        </motion.button>
+        <motion.button
           type="button"
+          whileHover={{ scale: 1.07, rotate: -18 }}
+          whileTap={{ scale: 0.93 }}
+          transition={{ type: "spring", stiffness: 420, damping: 24 }}
           onClick={() => {
             setPlaying(false);
             const s = usePetaStore.getState();
@@ -173,55 +190,41 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
           }}
           aria-label={t.peta.restart}
           title={t.peta.restart}
-          className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-current/25"
+          className="inline-flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-full border border-current/25 hover:border-[var(--accent)] transition-colors"
         >
-          <RotateCcw className="h-4 w-4" aria-hidden />
-        </button>
-        <label className="flex items-center gap-1.5 text-xs">
-          <span className="opacity-75">{t.peta.speed}</span>
-          <select value={String(speed)} onChange={(e) => setSpeed(e.target.value === "auto" ? "auto" : (Number(e.target.value) as (typeof PLAY_SPEEDS)[number]))} className="rounded-md border border-current/25 bg-transparent px-1.5 py-1 text-xs">
-            {PLAY_SPEEDS.map((v) => (
-              <option key={String(v)} value={String(v)} className="text-black">
-                {t.peta.speedUnit(v)}
-              </option>
-            ))}
-          </select>
-        </label>
-        <div className="flex overflow-hidden rounded-full border border-current/25 text-xs" role="radiogroup" aria-label={t.peta.axis}>
-          {AXIS_MODES.map((m) => (
-            <button key={m} type="button" role="radio" aria-checked={mode === m} onClick={() => setMode(m)} className={cn("px-2.5 py-1.5", mode === m ? "bg-[var(--accent)] text-[#0d0b09]" : "opacity-80 hover:opacity-100")}>
-              {modeLabel[m]}
-            </button>
-          ))}
-        </div>
-        <div className="flex overflow-hidden rounded-full border border-current/25 text-xs" role="radiogroup" aria-label={`${t.peta.rangeMode} / ${t.peta.pointMode}`}>
+          <RotateCcw className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden />
+        </motion.button>
+        <div className="flex shrink-0 overflow-hidden rounded-full border border-current/25 text-[11px] sm:text-xs" role="radiogroup" aria-label={`${t.peta.rangeMode} / ${t.peta.pointMode}`}>
           {[false, true].map((p) => (
-            <button
+            <motion.button
               key={String(p)}
               type="button"
               role="radio"
+              whileTap={{ scale: 0.96 }}
               aria-checked={point === p}
               onClick={() => {
                 setPoint(p);
                 if (p) applyPoint(pMid);
               }}
-              className={cn("px-2.5 py-1.5", point === p ? "bg-[var(--accent)] text-[#0d0b09]" : "opacity-80 hover:opacity-100")}
+              className={cn("px-2.5 py-1 sm:px-3 sm:py-1.5 transition-colors", point === p ? "bg-[var(--accent)] text-[#0d0b09] font-medium" : "opacity-80 hover:opacity-100")}
             >
               {p ? t.peta.pointMode : t.peta.rangeMode}
-            </button>
+            </motion.button>
           ))}
         </div>
-        <div className="ml-auto flex items-center gap-2 shrink-0">
-          <p className="font-display text-sm sm:text-base lg:text-lg font-semibold tabular-nums whitespace-nowrap" aria-live="polite" data-peta-range>
+        <div className="ml-auto flex min-w-0 items-center gap-1.5 sm:gap-2">
+          <p className="truncate font-display text-xs sm:text-base lg:text-lg font-semibold tabular-nums" aria-live="polite" data-peta-range>
             {label}
           </p>
-          <button
+          <motion.button
             type="button"
+            whileHover={{ scale: 1.07 }}
+            whileTap={{ scale: 0.93 }}
             onClick={() => setTimeAxisCollapsed(!timeAxisCollapsed)}
             aria-expanded={!timeAxisCollapsed}
-            aria-label={timeAxisCollapsed ? (lang === "en" ? "Show time slider" : "Tampilkan slider waktu") : (lang === "en" ? "Hide time slider" : "Sembunyikan slider waktu")}
-            title={timeAxisCollapsed ? (lang === "en" ? "Buka slider waktu" : "Buka slider waktu") : (lang === "en" ? "Sembunyikan slider waktu" : "Sembunyikan slider waktu")}
-            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-current/25 hover:border-[var(--accent)] hover:bg-current/10 transition-colors"
+            aria-label={timeAxisCollapsed ? "Tampilkan slider waktu" : "Sembunyikan slider waktu"}
+            title={timeAxisCollapsed ? "Buka slider waktu" : "Sembunyikan slider waktu"}
+            className="inline-flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-full border border-current/25 hover:border-[var(--accent)] hover:bg-current/10 transition-colors"
           >
             <ChevronDown
               className={cn(
@@ -230,7 +233,7 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
               )}
               aria-hidden
             />
-          </button>
+          </motion.button>
         </div>
       </div>
 
@@ -254,7 +257,7 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
               aria-valuemin={-1_647_974}
               aria-valuemax={END_YEAR}
               onClick={() => setTimeAxisCollapsed(false)}
-              title={lang === "en" ? "Click to open full slider" : "Klik untuk membuka slider lengkap"}
+              title="Klik untuk membuka slider lengkap"
               className="group relative h-1.5 w-full cursor-pointer overflow-hidden rounded-full bg-white/10 hover:bg-white/15 transition-colors"
             >
               <div
@@ -283,26 +286,29 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
         aria-hidden={timeAxisCollapsed}
       >
         <div className="min-h-0 overflow-hidden">
-          <div className="space-y-2 pt-2">
-            <div className="flex flex-wrap items-center gap-1.5" aria-label={t.peta.presets} role="group">
+          <div className="space-y-1.5 pt-1.5 sm:space-y-2 sm:pt-2">
+            <div className="flex flex-nowrap items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0" aria-label={t.peta.presets} role="group">
               {ERA_PRESETS.map((p) => (
-                <button
+                <motion.button
                   key={p.id}
                   type="button"
+                  whileHover={{ scale: 1.05, y: -1 }}
+                  whileTap={{ scale: 0.96 }}
+                  transition={{ type: "spring", stiffness: 450, damping: 24 }}
                   tabIndex={timeAxisCollapsed ? -1 : 0}
                   onClick={() => {
                     setPoint(false);
                     setRange(normalizeRange({ from: p.from, to: p.to }));
                   }}
-                  className="rounded-full border border-current/25 px-2.5 py-1 text-xs hover:border-[var(--accent)]"
+                  className="shrink-0 whitespace-nowrap rounded-full border border-current/25 px-2.5 py-1 text-[11px] sm:text-xs transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
                 >
-                  {lang === "en" ? p.en : p.id_}
-                </button>
+                  {p.id_}
+                </motion.button>
               ))}
             </div>
 
             <div ref={track} className="relative h-16 select-none" onPointerDown={trackDown} data-peta-axis>
-              <svg className="pointer-events-none absolute inset-x-0 top-0 h-10 w-full" viewBox={`0 0 ${BINS} 40`} preserveAspectRatio="none" aria-hidden>
+              <svg ref={histoRef} className="pointer-events-none absolute inset-x-0 top-0 h-10 w-full" viewBox={`0 0 ${BINS} 40`} preserveAspectRatio="none" aria-hidden>
                 {bins.map((v, i) => (v > 0 ? <rect key={i} x={i + 0.1} width={0.8} y={40 - Math.max(2, (v / maxBin) * 38)} height={Math.max(2, (v / maxBin) * 38)} fill="currentColor" opacity={0.45} /> : null))}
               </svg>
               <div className="absolute inset-x-0 top-10 h-0.5 -translate-y-1/2 bg-current opacity-30" aria-hidden />
@@ -382,13 +388,6 @@ export function TimeAxis({ filters = EMPTY_FILTERS }: { filters?: Filters }) {
           </div>
         </div>
       </div>
-
-      {/* <div>
-        <p className="mb-1 font-mono text-[10px] uppercase tracking-widest opacity-70">
-          {t.peta.kingdoms} · {t.peta.kingdomsApprox}
-        </p>
-        <KingdomBands mode={mode} />
-      </div> */}
     </section>
   );
 }

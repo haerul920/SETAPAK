@@ -38,11 +38,11 @@ function envelope(ac: AudioContext, peak: number, attack: number, release: numbe
 }
 
 export function playSfx(kind: Sfx): void {
-  const { sound, volume } = useSetapakStore.getState();
+  const { sound } = useSetapakStore.getState();
   if (!sound) return;
   const ac = audio();
   if (!ac) return;
-  const v = 0.18 * volume;
+  const v = 0.32;
   const out = ac.destination;
   const t = ac.currentTime;
 

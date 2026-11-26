@@ -62,6 +62,7 @@ export function SceneLayers({ layout }: { layout: TimelineLayout }) {
   const spans = useMemo(() => sceneSpans(layout.scale), [layout]);
   const [active, setActive] = useState<SceneEra[]>(["purba"]);
   const refs = useRef<Partial<Record<SceneEra, HTMLDivElement | null>>>({});
+  const planesCache = useRef<Partial<Record<SceneEra, HTMLElement[]>>>({});
   const paletteRef = useRef<HTMLDivElement>(null);
   usePaletteVars(paletteRef, 320);
 
@@ -82,16 +83,17 @@ export function SceneLayers({ layout }: { layout: TimelineLayout }) {
         // siluet baru naik dari bawah, yang lama turun saat memudar
         el.style.transform = reduced ? "none" : `translate3d(0, ${((1 - o) * 14).toFixed(1)}%, 0)`;
         if (o > 0.001) {
-          const planes = el.querySelectorAll<HTMLElement>("[data-plane]");
-          planes.forEach((pl, i) => {
+          const planes = (planesCache.current[s.era] ??= Array.from(el.querySelectorAll<HTMLElement>("[data-plane]")));
+          for (let i = 0; i < planes.length; i++) {
             const shift = reduced ? 0 : (y * PLANE_FACTORS[i] * PAN) % tile;
-            pl.style.transform = `translate3d(${(-shift).toFixed(1)}px, 0, 0)`;
-          });
+            planes[i].style.transform = `translate3d(${(-shift).toFixed(1)}px, 0, 0)`;
+          }
         }
       }
       const key = on.join(",");
       if (key !== last) {
         last = key;
+        planesCache.current = {};
         setActive(on);
       }
     };

@@ -48,7 +48,7 @@ export function useObjectMotion<T extends HTMLElement>(ref: RefObject<T | null>,
       if (o.range) p = (y - o.range[0]) / Math.max(1, o.range[1] - o.range[0]);
       else p = (y - (o.y - viewport * 0.55)) / (viewport * 0.45);
       p = reduced ? 1 : Math.min(1, Math.max(0, p));
-      if (Math.abs(p - lastP) > 0.002) {
+      if (Math.abs(p - lastP) > 0.006 || ((p === 0 || p === 1) && p !== lastP)) {
         if (o.thresholds && o.onCross && lastP >= 0) {
           for (const th of o.thresholds) {
             if (lastP < th && p >= th) o.onCross(th, true);
@@ -63,24 +63,27 @@ export function useObjectMotion<T extends HTMLElement>(ref: RefObject<T | null>,
       if (!reduced) {
         // parallax dan kemiringan ditulis langsung sebagai transform elemen .obj-move (bukan variabel
         // CSS) supaya tidak memicu hitung ulang style seluruh isi objek setiap frame
-        const par = (y - o.y) * ((o.speed ?? 1) - 1);
-        const target = Math.max(-3, Math.min(3, velocity / 900));
-        tilt += (target - tilt) * 0.12;
-        if (Math.abs(tilt) < 0.01) tilt = 0;
-        const mover = (moverEl ??= el.querySelector<HTMLElement>(".obj-move"));
-        if (mover && Math.abs(y - o.y) < viewport * 1.5) {
-          const tf = `translate3d(0, ${par.toFixed(1)}px, 0) rotate(${tilt.toFixed(2)}deg)`;
-          if (tf !== lastTf) {
-            mover.style.transform = tf;
-            lastTf = tf;
+        const dist = Math.abs(y - o.y);
+        if (dist < viewport * 1.1) {
+          const par = (y - o.y) * ((o.speed ?? 1) - 1);
+          const target = Math.max(-2.5, Math.min(2.5, velocity / 1000));
+          tilt += (target - tilt) * 0.14;
+          if (Math.abs(tilt) < 0.02) tilt = 0;
+          const mover = (moverEl ??= el.querySelector<HTMLElement>(".obj-move"));
+          if (mover) {
+            const tf = `translate3d(0, ${par.toFixed(1)}px, 0) rotate(${tilt.toFixed(2)}deg)`;
+            if (tf !== lastTf) {
+              mover.style.transform = tf;
+              lastTf = tf;
+            }
           }
+          // terus meluruh ke tegak meski guliran berhenti
+          if (tilt !== 0 && !raf)
+            raf = requestAnimationFrame(() => {
+              raf = 0;
+              apply();
+            });
         }
-        // terus meluruh ke tegak meski guliran berhenti
-        if (tilt !== 0 && !raf)
-          raf = requestAnimationFrame(() => {
-            raf = 0;
-            apply();
-          });
       }
       const isLive = Math.abs(y - o.y) < viewport * 1.2 ? "1" : "0";
       if (isLive !== live) {

@@ -42,6 +42,7 @@ export function AmbientLayers({ layout }: { layout: TimelineLayout }) {
   );
   const [active, setActive] = useState<LayerId[]>(["strata"]);
   const refs = useRef<Partial<Record<LayerId, HTMLDivElement | null>>>({});
+  const depthCache = useRef<Partial<Record<LayerId, HTMLElement[]>>>({});
 
   useEffect(() => {
     let last = "";
@@ -60,17 +61,19 @@ export function AmbientLayers({ layout }: { layout: TimelineLayout }) {
         if (el) {
           el.style.opacity = o.toFixed(3);
           if (!reduced && o > 0.001) {
-            // parallax: transform langsung ke elemen berkedalaman (tanpa variabel CSS turunan)
-            const base = -(y * 0.12) % 2400;
-            el.querySelectorAll<HTMLElement>("[data-depth]").forEach((d) => {
+            const base = -(y * 0.12) % 260;
+            const list = (depthCache.current[s.id] ??= Array.from(el.querySelectorAll<HTMLElement>("[data-depth]")));
+            for (let i = 0; i < list.length; i++) {
+              const d = list[i];
               d.style.transform = `translate3d(0, ${(base * Number(d.dataset.depth)).toFixed(1)}px, 0)`;
-            });
+            }
           }
         }
       }
       const key = on.join(",");
       if (key !== last) {
         last = key;
+        depthCache.current = {};
         setActive(on);
       }
     };
@@ -144,7 +147,7 @@ function Particles({ n, seed, className, color, size = [1.5, 3.5], drift = "ambi
 function Strata() {
   return (
     <>
-      <div className="absolute inset-x-0 -top-[2400px] h-[calc(100%+4800px)]" {...parallax(1)}>
+      <div className="absolute inset-x-0 -top-[260px] h-[calc(100%+520px)]" {...parallax(1)}>
         <svg className="h-full w-full" preserveAspectRatio="none">
           <defs>
             <pattern id="strata-p" width="1200" height="260" patternUnits="userSpaceOnUse">
@@ -157,7 +160,7 @@ function Strata() {
           <rect width="100%" height="100%" fill="url(#strata-p)" />
         </svg>
       </div>
-      <Particles n={26} seed={3} color="rgba(217,199,167,0.35)" />
+      <Particles n={18} seed={3} color="rgba(217,199,167,0.35)" />
     </>
   );
 }
@@ -172,15 +175,6 @@ function Cave() {
   return (
     <>
       <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse at 50% 40%, transparent 30%, rgba(0,0,0,0.55) 100%)" }} />
-      <div className="absolute inset-x-0 -top-[2400px] h-[calc(100%+4800px)] opacity-[0.07]" {...parallax(0.6)}>
-        <svg className="h-full w-full">
-          <filter id="cave-noise">
-            <feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="3" seed="7" />
-            <feColorMatrix values="0 0 0 0 0.85  0 0 0 0 0.55  0 0 0 0 0.35  0 0 0 0.9 0" />
-          </filter>
-          <rect width="100%" height="100%" filter="url(#cave-noise)" />
-        </svg>
-      </div>
       <Drip left="18%" delay={0} />
       <Drip left="63%" delay={2.7} />
       <Drip left="81%" delay={5.1} />
@@ -298,7 +292,7 @@ function Sea() {
 function Paper() {
   return (
     <>
-      <div className="absolute inset-x-0 -top-[2400px] h-[calc(100%+4800px)]" {...parallax(0.8)}>
+      <div className="absolute inset-x-0 -top-[360px] h-[calc(100%+720px)]" {...parallax(0.8)}>
         <svg className="h-full w-full opacity-[0.10]">
           <defs>
             <pattern id="map-grid" width="180" height="180" patternUnits="userSpaceOnUse">

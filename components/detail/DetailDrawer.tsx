@@ -1,11 +1,12 @@
 "use client";
 
 import { AlertTriangle, MapPin, X } from "lucide-react";
+import { motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { getLenis } from "@/components/layout/SmoothScrollProvider";
+import { getLenis, useLenisContainer } from "@/components/layout/SmoothScrollProvider";
 import { SourceList } from "@/components/event/SourceList";
 import { StatusBadge } from "@/components/event/StatusBadge";
 import { sortedEvents } from "@/data";
@@ -42,6 +43,7 @@ export function DetailDrawer() {
   const [visible, setVisible] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
+  useLenisContainer(body, undefined, Boolean(shownId && mounted));
   const close = useCallback(() => openEvent(null), [openEvent]);
 
   // buka/tutup dengan transisi; isi tetap terpasang selama animasi tutup
@@ -120,9 +122,16 @@ export function DetailDrawer() {
               </p>
             )}
           </div>
-          <button type="button" onClick={close} className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full hover:bg-current/10" aria-label={t.close}>
+          <motion.button
+            type="button"
+            whileHover={{ scale: 1.08, rotate: 90 }}
+            whileTap={{ scale: 0.92 }}
+            onClick={close}
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full hover:bg-current/10"
+            aria-label={t.close}
+          >
             <X className="h-5 w-5" aria-hidden />
-          </button>
+          </motion.button>
         </div>
         <div ref={body} className="flex-1 space-y-7 overflow-y-auto overscroll-contain px-5 pb-10 pt-4">
           <header className="space-y-2">
@@ -139,7 +148,6 @@ export function DetailDrawer() {
                 {t.event.checkNote}
               </p>
             )}
-            {loc.isFallbackId && lang === "en" && <p className="text-xs opacity-70">{t.detail.fallback}</p>}
           </header>
 
           {gallery.length > 0 && <Gallery items={gallery} />}

@@ -9,7 +9,7 @@ import { useCopy } from "@/lib/useCopy";
 const TEXT = {
   id: {
     intro:
-      "SETAPAK (Situs Edukasi Tentang Aneka Peninggalan Kebudayaan) adalah satu guliran panjang menembus waktu: pengunjung mulai di 1,65 juta tahun lalu dan terus menggulir sampai tiba di 2026. Penghitung tahun berjalan mengikuti guliran, dan setiap peristiwa cagar budaya muncul tepat di tahunnya. Karya ini disiapkan untuk BUDAYA GO! 2026, kategori Inovasi Digital.",
+      "SETAPAK (Situs Edukasi Tentang Aneka Peninggalan Kebudayaan) adalah sebuah linimasa interaktif menembus waktu: pengunjung mulai di 1,65 juta tahun lalu dan terus menggulir sampai tiba di 2026. Penghitung tahun berjalan mengikuti linimasa, dan setiap peristiwa cagar budaya muncul tepat di tahunnya. Karya ini disiapkan untuk BUDAYA GO! 2026, kategori Inovasi Digital.",
     methodTitle: "Cara kami menyusun konten",
     method: [
       "Setiap fakta berasal dari satu berkas data yang dikurasi dari sumber resmi, ilmiah, dan media. Tidak ada tahun atau angka yang dikarang.",

@@ -1,18 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useReducedMotion } from "@/lib/store";
-import { useQuality } from "./backgroundStore";
 
 /**
- * Lapisan 5: vignette radial lembut dan film grain halus (opasitas sekitar 5%). Grain adalah ubin
- * noise yang dibuat sekali lalu digeser dengan transform bertahap, jadi murah. Vignette melemah
- * sendiri di masa terang (html[data-tone="light"]). Pada mode tanpa animasi atau kualitas hemat,
- * grain diam.
+ * Lapisan 5: vignette radial lembut dan film grain halus statis. Vignette melemah
+ * sendiri di masa terang (html[data-tone="light"]).
  */
 export function FilmGrain() {
-  const reduced = useReducedMotion();
-  const quality = useQuality();
   const [uri, setUri] = useState<string | null>(null);
 
   useEffect(() => {
@@ -35,7 +29,6 @@ export function FilmGrain() {
     setUri(c.toDataURL("image/png"));
   }, []);
 
-  const animated = !reduced && quality >= 2;
   return (
     <>
       <div
@@ -47,8 +40,8 @@ export function FilmGrain() {
       {uri && (
         <div className="pointer-events-none fixed inset-0 z-[25] overflow-hidden" aria-hidden data-grain>
           <div
-            className="absolute -inset-[10%] opacity-[0.045]"
-            style={{ backgroundImage: `url(${uri})`, backgroundSize: "192px 192px", animation: animated ? "grain-shift 0.9s steps(6) infinite" : "none" }}
+            className="absolute inset-0 opacity-[0.038]"
+            style={{ backgroundImage: `url(${uri})`, backgroundSize: "192px 192px" }}
           />
         </div>
       )}

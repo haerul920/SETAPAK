@@ -1,10 +1,10 @@
 "use client";
 
-import { AlertTriangle, ExternalLink, X } from "lucide-react";
+import { ExternalLink, X } from "lucide-react";
+import { motion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { getLenis } from "@/components/layout/SmoothScrollProvider";
-import { StatusBadge } from "@/components/event/StatusBadge";
+import { getLenis, useLenisContainer } from "@/components/layout/SmoothScrollProvider";
 import { TRACE_ICON } from "@/components/scroll/TraceStones";
 import { useFocusTrap } from "@/lib/hooks/useFocusTrap";
 import { imagesFor } from "@/lib/media";
@@ -34,6 +34,7 @@ export function TraceDrawer() {
   const [visible, setVisible] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
+  useLenisContainer(body, undefined, Boolean(shownId && mounted));
   const close = useCallback(() => openTrace(null), [openTrace]);
 
   useEffect(() => {
@@ -84,7 +85,7 @@ export function TraceDrawer() {
   const lite = shownId ? traceLiteById.get(shownId) : undefined;
   if (!mounted || !lite) return null;
   const Icon = TRACE_ICON[lite.category];
-  const name = lang === "en" && lite.nameEn ? lite.nameEn : lite.name;
+  const name = lite.name;
   const photos = imagesFor(lite.id);
   const summarySource = full?.summarySource === "wikipedia-id" ? "Wikipedia" : "Wikidata";
 
@@ -119,27 +120,29 @@ export function TraceDrawer() {
               {full ? ` · ${full.province}` : ""}
             </p>
           </div>
-          <button type="button" onClick={close} className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full hover:bg-current/10" aria-label={t.close}>
+          <motion.button
+            type="button"
+            whileHover={{ scale: 1.08, rotate: 90 }}
+            whileTap={{ scale: 0.92 }}
+            onClick={close}
+            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full hover:bg-current/10"
+            aria-label={t.close}
+          >
             <X className="h-5 w-5" aria-hidden />
-          </button>
+          </motion.button>
         </div>
         <div ref={body} className="flex-1 space-y-6 overflow-y-auto overscroll-contain px-5 pb-10 pt-4" aria-busy={!full}>
           <header className="space-y-2">
             <h2 id="trace-title" className="font-display text-2xl font-semibold leading-tight md:text-3xl">
               {name}
             </h2>
-            <div className="flex flex-wrap items-center gap-2">
-              <StatusBadge status="perlu-cek" />
-              {full && (
+            {full && (
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full border border-current/20 px-2.5 py-0.5 font-mono text-[11px] uppercase tracking-wider opacity-80">
                   {t.trace.kind[full.kind] ?? full.kind}
                 </span>
-              )}
-            </div>
-            <p className="flex items-start gap-2 text-sm text-check">
-              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
-              {t.trace.auto}
-            </p>
+              </div>
+            )}
           </header>
 
           {photos.length > 0 ? <Gallery items={photos} /> : <p className="text-xs opacity-70">{t.trace.noPhoto}</p>}
