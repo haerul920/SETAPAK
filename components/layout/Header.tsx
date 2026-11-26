@@ -16,28 +16,20 @@ const NAV = [
   { href: "/kuis", key: "kuis" },
 ] as const;
 
+const KAWUNG_ANGLES = [45, 135, 225, 315];
+
+/** Lambang SETAPAK: motif batik kawung, empat kelopak menghadap empat penjuru waktu (sama dengan app/icon.svg). */
 function SetapakMark({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden>
-      <defs>
-        <linearGradient id="hdr-gold" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#f7d788" />
-          <stop offset="55%" stopColor="#e7b75f" />
-          <stop offset="100%" stopColor="#b7862f" />
-        </linearGradient>
-      </defs>
-      <rect x="2" y="2" width="60" height="60" rx="15" fill="#16120e" stroke="url(#hdr-gold)" strokeWidth="2.2" strokeOpacity="0.8" />
-      <circle cx="32" cy="24" r="12" fill="none" stroke="url(#hdr-gold)" strokeWidth="1.2" strokeOpacity="0.4" />
-      <path d="M32 9.5 L33.8 14 L32.8 14 L32.8 16 L31.2 16 L31.2 14 L30.2 14 Z" fill="url(#hdr-gold)" />
-      <path d="M25 23.5 C25 18 28 15.8 32 15.8 C36 15.8 39 18 39 23.5 Z" fill="url(#hdr-gold)" />
-      <rect x="21" y="24.5" width="22" height="3" rx="1.2" fill="url(#hdr-gold)" />
-      <rect x="17" y="28.5" width="30" height="3.2" rx="1.2" fill="url(#hdr-gold)" opacity="0.92" />
-      <rect x="13.5" y="32.7" width="37" height="3.4" rx="1.4" fill="url(#hdr-gold)" opacity="0.82" />
-      <path d="M29.6 36 C27 41 22.5 45 18 54" fill="none" stroke="url(#hdr-gold)" strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M34.4 36 C37 41 41.5 45 46 54" fill="none" stroke="url(#hdr-gold)" strokeWidth="2.2" strokeLinecap="round" />
-      <circle cx="32" cy="40" r="1.7" fill="#f7d788" />
-      <circle cx="29.5" cy="45" r="2" fill="url(#hdr-gold)" />
-      <circle cx="34.5" cy="49.5" r="2.3" fill="url(#hdr-gold)" />
+      <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="#16120e" stroke="#e7b75f" strokeWidth="2" strokeOpacity="0.45" />
+      {KAWUNG_ANGLES.map((a) => (
+        <g key={a} transform={`rotate(${a} 32 32)`}>
+          <ellipse cx="32" cy="18.5" rx="7.2" ry="11" fill="#e7b75f" />
+          <ellipse cx="32" cy="17" rx="1.6" ry="3.4" fill="#16120e" />
+        </g>
+      ))}
+      <circle cx="32" cy="32" r="3.2" fill="#f7d788" />
     </svg>
   );
 }

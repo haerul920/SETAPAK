@@ -21,7 +21,7 @@ const ROLE_LABEL: Record<string, { id: string; en: string }> = {
 function Row({ m }: { m: MediaEntry }) {
   const { t, lang } = useCopy();
   return (
-    <li className="flex gap-4 rounded-2xl border border-sand-500/20 bg-ink-900 p-3">
+    <li className="flex min-w-0 gap-4 rounded-2xl border border-sand-500/20 bg-ink-900 p-3">
       {m.kind === "image" ? (
         <div className="relative h-20 w-28 shrink-0 overflow-hidden rounded-lg bg-ink-800">
           <Image src={m.src} alt={altFor(m, lang)} fill sizes="120px" className="object-cover" placeholder={m.blurDataURL ? "blur" : "empty"} blurDataURL={m.blurDataURL} />
@@ -31,8 +31,8 @@ function Row({ m }: { m: MediaEntry }) {
           <Music className="h-6 w-6 text-gold-400" aria-hidden />
         </div>
       )}
-      <div className="min-w-0 flex-1 text-sm">
-        <p className="break-words font-semibold text-sand-100">{m.title.replace(/^File:/, "")}</p>
+      <div className="min-w-0 flex-1 text-sm [overflow-wrap:anywhere]">
+        <p className="font-semibold text-sand-100">{m.title.replace(/^File:/, "")}</p>
         <p className="text-sand-300">
           {t.credits.author}: {m.author}
         </p>
