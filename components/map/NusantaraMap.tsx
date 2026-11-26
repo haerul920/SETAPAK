@@ -299,6 +299,28 @@ export function NusantaraMap({ pins, toYear, pulse, glow, onReady }: MapProps) {
     controls.minPolarAngle = 0.15;
     controls.target.set(0, 0, 0);
 
+    // Rotasi dikunci: seret = geser, cubit/gulir = zoom. Sudut pandang hanya diatur kode.
+    controls.enableRotate = false;
+    controls.minAzimuthAngle = 0;
+    controls.maxAzimuthAngle = 0;
+    controls.mouseButtons = { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN };
+    controls.touches = { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_PAN };
+
+    // Layar HP: tampilan 2D dari atas (kamera tegak lurus, utara di atas). Desktop: 3D miring.
+    const mobileMq = window.matchMedia("(max-width: 767px)");
+    const applyViewMode = () => {
+      if (mobileMq.matches) {
+        controls.minPolarAngle = 0;
+        controls.maxPolarAngle = 0.0001;
+      } else {
+        controls.minPolarAngle = 0.15;
+        controls.maxPolarAngle = Math.PI / 2.15;
+      }
+      controls.update();
+    };
+    applyViewMode();
+    mobileMq.addEventListener("change", applyViewMode);
+
     liveCameraRef.current = { camera, controls, renderer, scene };
 
     const onControlStart = () => {
@@ -1132,6 +1154,7 @@ export function NusantaraMap({ pins, toYear, pulse, glow, onReady }: MapProps) {
       window.clearTimeout(hintTimer);
       document.removeEventListener("fullscreenchange", onFullscreenChange);
       controls.removeEventListener("start", onControlStart);
+      mobileMq.removeEventListener("change", applyViewMode);
       canvas.removeEventListener("pointerdown", onPointerDown);
       canvas.removeEventListener("pointerup", onPointerUp);
       canvas.removeEventListener("pointermove", onPointerMove);
@@ -1280,7 +1303,7 @@ export function NusantaraMap({ pins, toYear, pulse, glow, onReady }: MapProps) {
         >
           <Box className="h-3.5 w-3.5 text-[var(--accent)] shrink-0" />
           <span>
-            <strong className="text-[#f5ecdc]">Rotasi 3D:</strong> Klik kiri & seret · <strong className="text-[#f5ecdc]">Geser:</strong> Klik kanan / Shift · <strong className="text-[#f5ecdc]">Zoom:</strong> Gulir roda mouse
+            <strong className="text-[#f5ecdc]">Geser:</strong> Klik & seret · <strong className="text-[#f5ecdc]">Zoom:</strong> Gulir roda mouse
           </span>
           <button
             type="button"

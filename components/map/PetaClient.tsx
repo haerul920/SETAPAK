@@ -1,7 +1,7 @@
 "use client";
 
 import type { Map as MlMap } from "maplibre-gl";
-import { Camera, Filter, ListOrdered, Link2, Printer, RotateCcw, X } from "lucide-react";
+import { Camera, Filter, ListOrdered, Link2, Printer, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { DetailDrawer } from "@/components/detail/DetailDrawer";
@@ -13,6 +13,7 @@ import { usePetaPrefs, usePetaStore } from "@/lib/peta-store";
 import { END_YEAR, formatYear } from "@/lib/time-scale";
 import { useCopy } from "@/lib/useCopy";
 import { cn } from "@/lib/utils";
+import { BottomSheet } from "./BottomSheet";
 import { MapFilters } from "./MapFilters";
 import { NusantaraMap } from "./NusantaraMap";
 import { categoryColor } from "./pins";
@@ -49,6 +50,15 @@ export function PetaClient() {
   const [pulse, setPulse] = useState<ReadonlySet<string>>(new Set());
   const [showFiltersAside, setShowFiltersAside] = useState(true);
   const [showEventsAside, setShowEventsAside] = useState(true);
+  // layar HP: kartu situs dibuka sebagai drawer agar tidak menutupi titik di peta
+  const [isMobile, setIsMobile] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)");
+    const on = () => setIsMobile(mq.matches);
+    on();
+    mq.addEventListener("change", on);
+    return () => mq.removeEventListener("change", on);
+  }, []);
 
   const toggleFilters = () => {
     if (typeof window !== "undefined" && window.innerWidth < 768) {
@@ -326,7 +336,7 @@ export function PetaClient() {
             </div>
           </div>
           <div className="pointer-events-none absolute inset-y-0 left-3 z-10 flex flex-col justify-end pb-3 pt-[7.5rem] md:pt-16">
-            <SiteCard />
+            {!isMobile && <SiteCard />}
           </div>
           {toast && (
             <p className="absolute left-1/2 top-16 z-20 -translate-x-1/2 rounded-full bg-[var(--accent)] px-4 py-1.5 text-xs font-semibold text-[#0d0b09]" role="status">
@@ -376,15 +386,15 @@ export function PetaClient() {
 
       {/* lembar bawah di layar kecil */}
       {sheet !== "none" && (
-        <div className="peta-noprint fixed inset-x-0 bottom-0 z-40 flex max-h-[72vh] flex-col rounded-t-3xl border-t border-current/15 bg-[var(--surface)] shadow-2xl" role="dialog" aria-label={sheet === "filters" ? t.peta.filters : t.peta.list} data-lenis-prevent>
-          <div className="flex items-center justify-between px-4 pt-2.5">
-            <span className="mx-auto h-1 w-10 rounded-full bg-current/25" aria-hidden />
-            <button type="button" onClick={() => setSheet("none")} className="absolute right-2 top-1.5 inline-flex h-9 w-9 items-center justify-center rounded-full hover:bg-current/10" aria-label={t.peta.closeSheet}>
-              <X className="h-5 w-5" aria-hidden />
-            </button>
-          </div>
-          <div className="min-h-0 flex-1 overflow-y-auto">{sheet === "filters" ? <MapFilters /> : <RangeEventList events={events} />}</div>
-        </div>
+        <BottomSheet key={sheet} label={sheet === "filters" ? t.peta.filters : t.peta.list} fill={sheet === "list"} onClose={() => setSheet("none")}>
+          {sheet === "filters" ? <MapFilters /> : <RangeEventList events={events} />}
+        </BottomSheet>
+      )}
+
+      {isMobile && sheet === "none" && siteSlug && siteBySlug[siteSlug] && (
+        <BottomSheet key={siteSlug} label={siteBySlug[siteSlug].name} maxHeight="88dvh" peek={0.5} overlayHandle onClose={() => usePetaStore.getState().select(null)}>
+          <SiteCard inSheet />
+        </BottomSheet>
       )}
 
       <DetailDrawer />
